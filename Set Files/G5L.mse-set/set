@@ -1,6 +1,6 @@
 ﻿mse_version: 2.6.0
 game: magic
-game_version: 2026-09-24
+game_version: 2026-11-09
 stylesheet: m15-altered
 stylesheet_version: 2026-09-13
 set_info:
@@ -8172,7 +8172,7 @@ card:
 		!tag GolnaRule
 		3color
 		!tag Shomi
-		!update nerfed: Now discards two cards.
+		!update nerfed: Was Draw X cards, then discard two.
 	uid: 10918977531317971923783472526580
 	linked_card_1: 
 	linked_card_2: 
@@ -8239,7 +8239,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-11-03 12:03:50
-	time_modified: 2026-10-31 14:30:35
+	time_modified: 2026-11-29 14:27:49
 	name: Call to Wander
 	casting_cost: 1GUR
 	image: image188.png
@@ -8253,7 +8253,7 @@ card:
 	sub_type_2: 
 	sub_type_3: 
 	rarity: uncommon
-	rule_text: Draw a card for each differently named land you control. Then discard two cards.
+	rule_text: Look at the top X cards of your library, where X is the number of differently named land you control. Put up to three into your hand and the rest on the bottom in a random order.
 	flavor_text:
 		<i-flavor>“You look like someone who enjoys regretting things later. I like that.”<soft-line>
 		—<error-spelling:en_US>Shomi</error-spelling:en_US>, Wanderer of Tales</soft-line></i-flavor>
@@ -10082,6 +10082,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
+		!update
 	uid: 27648597005101698095943875367207
 	linked_card_1: 
 	linked_card_2: 
@@ -10148,7 +10149,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-11-03 12:06:20
-	time_modified: 2025-12-21 03:35:47
+	time_modified: 2026-11-29 14:23:16
 	name: Avaz Fortress
 	image: image91.png
 	image_2: 
@@ -10162,7 +10163,7 @@ card:
 	sub_type_3: 
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Avaz Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Avaz Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Avaz Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Avaz Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>R</sym-auto>.”
 	flavor_text:
 		<i-flavor>“Strength without purpose is cruelty. Purpose without strength is fantasy. <error-spelling:en_US>Avaz</error-spelling:en_US> balanced both and prospered”<soft-line>
@@ -10178,6 +10179,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
+		!update
 	uid: 50387987227798255624890056524026
 	linked_card_1: 
 	linked_card_2: 
@@ -10244,7 +10246,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-11-03 12:06:20
-	time_modified: 2025-12-21 03:36:55
+	time_modified: 2026-11-29 14:23:20
 	name: Danaj Fortress
 	image: image156.png
 	image_2: 
@@ -10258,7 +10260,7 @@ card:
 	sub_type_3: 
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Danaj Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Danaj Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Danaj Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Danaj Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>G</sym-auto>.”
 	flavor_text:
 		<i-flavor>“We built no armies because we fed everyone’s armies. That made us indispensable, and indispensable is better than invincible.”<soft-line>
@@ -10372,6 +10374,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
+		!update
 	uid: 95078080566626306281607542500172
 	linked_card_1: 
 	linked_card_2: 
@@ -10438,7 +10441,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-11-03 12:06:20
-	time_modified: 2025-12-21 03:42:06
+	time_modified: 2026-11-29 14:23:37
 	name: Nizev Fortress
 	image: image62.png
 	image_2: 
@@ -10452,7 +10455,7 @@ card:
 	sub_type_3: 
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Nizev Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Nizev Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Nizev Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Nizev Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>U</sym-auto>.”
 	flavor_text:
 		<i-flavor>“Let others boast of valor. We prefer accuracy. The brave charge into ambushes. The informed avoid them entirely.”<soft-line>
@@ -10659,6 +10662,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
+		!update
 	uid: 34261989849374682033899085845670
 	linked_card_1: 
 	linked_card_2: 
@@ -10725,7 +10729,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-11-03 12:06:20
-	time_modified: 2025-12-21 03:36:04
+	time_modified: 2026-11-29 14:23:44
 	name: Soli Fortress
 	image: image154.png
 	image_2: 
@@ -10739,7 +10743,7 @@ card:
 	sub_type_3: 
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Soli Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Soli Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Soli Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Soli Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>W</sym-auto>.”
 	flavor_text:
 		<i-flavor>“We are not the strongest alone, but alone is something <error-spelling:en_US>Soli</error-spelling:en_US> never is.”<soft-line>
@@ -10755,6 +10759,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
+		!update
 	uid: 66604884064350031523054204184237
 	linked_card_1: 
 	linked_card_2: 
@@ -10821,7 +10826,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-11-03 12:06:20
-	time_modified: 2025-12-21 03:41:10
+	time_modified: 2026-11-29 14:23:29
 	name: Kaneh Fortress
 	image: image237.png
 	image_2: 
@@ -10835,7 +10840,7 @@ card:
 	sub_type_3: 
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Kaneh Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Kaneh Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Kaneh Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Kaneh Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>B</sym-auto>.”
 	flavor_text:
 		<i-flavor>“<error-spelling:en_US>Sarvagan</error-spelling:en_US> called us rigid. <error-spelling:en_US>Kuravar</error-spelling:en_US> called us vile. We called them useless. Time proved one of us correct.”<soft-line>
@@ -21119,6 +21124,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
+		!update nerfed: Previously gained life if you controlled two other Satrapies.
 	uid: 45078732693830639657602030507044
 	linked_card_1: 
 	linked_card_2: 
@@ -21185,7 +21191,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-11-03 12:45:27
-	time_modified: 2025-12-11 15:19:53
+	time_modified: 2026-11-29 14:24:42
 	name: Seat of Power
 	image: image150.png
 	image_2: 
@@ -21199,7 +21205,7 @@ card:
 	sub_type_3: 
 	rarity: rare
 	rule_text:
-		<atom-cardname><nospellcheck>Seat of Power</nospellcheck></atom-cardname> and other <error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “When this land enters, if you control two or more other <error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words>, you gain 1 life.”
+		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “When this land enters tapped, you gain 1 life.”
 		<sym-auto>T</sym-auto>: Add <sym-auto>C</sym-auto>.
 	flavor_text:
 		<i-flavor>“Crowns may change brows, but <error-spelling:en_US>Soli</error-spelling:en_US> remembers those who rose for the realm and those who rose only for themselves.”<soft-line>

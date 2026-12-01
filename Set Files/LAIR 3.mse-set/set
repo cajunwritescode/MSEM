@@ -1,6 +1,6 @@
 ﻿mse_version: 2.6.0
 game: magic
-game_version: 2026-09-24
+game_version: 2026-11-09
 stylesheet: m15-altered
 stylesheet_version: 2026-09-13
 set_info:
@@ -422,7 +422,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL101)
-		!update
+
 	uid: 82651788512384548527440073916944
 	linked_card_1: 
 	linked_card_2: 
@@ -9344,9 +9344,7 @@ card:
 	copyright_3: 
 card:
 	has_styling: false
-	notes:
-		!hidetag (SL113)
-		!update
+	notes: !hidetag (SL113)
 	uid: 51006897072826223590554002975410
 	linked_card_1: 
 	linked_card_2: 
@@ -12101,7 +12099,6 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL120)
-		!update
 		!append  (If you cast this from your hand, exile it as it resolves. Whenever a creature you control dies, you may cast this card from exile without paying its mana cost.)
 	uid: 14507526206050469416761168870420
 	linked_card_1: 
@@ -12944,7 +12941,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL120)
-		!update
+
 	uid: 31115063513076217158563779984298
 	linked_card_1: 
 	linked_card_2: 
@@ -13136,7 +13133,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL120)
-		!update
+
 	uid: 49940398866121504314560634519179
 	linked_card_1: 
 	linked_card_2: 
@@ -13230,7 +13227,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL121)
-		!update
+
 	uid: 48800380174020006028828452212524
 	linked_card_1: 
 	linked_card_2: 
@@ -15309,7 +15306,6 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL122)
-		!update
 		!append  (If you cast this from your hand, exile it as it resolves. Whenever a creature you control dies, you may cast this card from exile without paying its mana cost.)
 	uid: 68556152670363647523286615990709
 	linked_card_1: 
@@ -20573,7 +20569,7 @@ card:
 		overlay: 
 	notes:
 		!hidetag (SL126)
-		!update
+
 	uid: 97109653108170000648954596249388
 	linked_card_1: 
 	linked_card_2: 
@@ -29598,6 +29594,7 @@ card:
 	notes:
 		Ophorio !hidetag (SL139)
 		http://ryky.deviantart.com/art/The-Last-Breath-672739692
+		!update
 		!append  (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)
 	uid: 90355439487332286426779338412273
 	linked_card_1: 
@@ -29665,7 +29662,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2016-08-03 11:55:47
-	time_modified: 2024-08-26 04:01:54
+	time_modified: 2026-11-29 14:38:34
 	card_color: blue
 	name: Reflected Moment
 	casting_cost: 4UU
@@ -29677,7 +29674,8 @@ card:
 	sub_type: <word-list-spell></word-list-spell>
 	rarity: rare
 	rule_text:
-		Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead. Shuffle Reflected Moment into its owner’s main library.
+		Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead.
+		Exile <atom-cardname><nospellcheck>Reflected Moment</nospellcheck></atom-cardname>.
 		<kw-0><nospellcheck><key>Prophecy <param-cost><sym>6UU</sym></param-cost></key></nospellcheck></kw-0>
 	flavor_text: <i-flavor>Live in all of the moments.</i-flavor>
 	illustrator: ryky
@@ -38588,9 +38586,7 @@ card:
 	copyright_3: 
 card:
 	has_styling: false
-	notes:
-		!update
-		!hidetag (SL147)
+	notes: !hidetag (SL147)
 	uid: 74270991998675395123596907011484
 	linked_card_1: 
 	linked_card_2: 
@@ -41495,7 +41491,7 @@ card:
 	secondary_copyright: Winter Playlist — Nix
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -42077,7 +42073,7 @@ card:
 	vorthos_box: The Lightning Thief — Kayiu
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -42174,7 +42170,7 @@ card:
 	copyright_3: Secret Lair: Is That A...?
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -44693,7 +44689,7 @@ card:
 	vorthos_box: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -44789,7 +44785,7 @@ card:
 	copyright_3: Going On An Adventure
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -44883,7 +44879,7 @@ card:
 	copyright_3: Going On An Adventure
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: 
@@ -46182,7 +46178,7 @@ card:
 		[-8]: <margin:130:0:0>Create a 5/5 white Avatar creature token with <kw-0><nospellcheck><key>protection from <param-name>odd mana values and a 5/5 white Avatar creature token with protection from even mana values</param-name>.</key></nospellcheck></kw-0></margin:130:0:0>
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: 
@@ -47727,7 +47723,7 @@ card:
 		[-3]: <margin:130:0:0>Look at the top six cards of your library. Put one of them into your hand and the rest on the bottom of your library in a random order.</margin:130:0:0>
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-21
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: two
@@ -48145,7 +48141,7 @@ card:
 	vorthos_box: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -48744,7 +48740,7 @@ card:
 	vorthos_box: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -48849,7 +48845,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -49471,7 +49467,7 @@ card:
 	vorthos_box: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -50211,7 +50207,6 @@ card:
 	notes:
 		!hidetag (SL145)
 		!num 1250
-		!update
 		Note for Cajun: I’d like to add gender to this card but I’m not sure how I’d do that for a dfc.
 	uid: 36048125358284486895645777264956
 	linked_card_1: 47315008017102350525073490754061
@@ -50313,7 +50308,7 @@ card:
 	vorthos_box: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -50410,7 +50405,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-21
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -50582,7 +50577,7 @@ card:
 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-21
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: two
@@ -50753,7 +50748,7 @@ card:
 		III — Create a 7/7 white, black, and green Horror Knight creature token with <kw-a><nospellcheck><key>trample</key></nospellcheck></kw-a> and “Whenever this creature is dealt damage, you lose that much life.”
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-21
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -50927,7 +50922,7 @@ card:
 		<margin:0:0:30>Identity Module gains “Players can’t gain life” and “At the beginning of each player’s upkeep, Identity Module deals 2 damage to that player.”</margin:0:0:30>
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-21
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -51206,7 +51201,7 @@ card:
 	vorthos_box: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -51308,7 +51303,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -51409,7 +51404,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -51514,7 +51509,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -51619,7 +51614,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-21
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -52082,7 +52077,6 @@ card:
 	notes:
 		!hidetag (SL145)
 		!num 1250
-		!update
 		Note for Cajun: I’d like to add gender to this card but I’m not sure how I’d do that for a dfc.
 	uid: 38994430302214323545189960557925
 	linked_card_1: 36048125358284486895645777264956

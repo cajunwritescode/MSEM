@@ -1,6 +1,6 @@
 ﻿mse_version: 2.6.0
 game: magic
-game_version: 2026-09-17
+game_version: 2026-11-09
 stylesheet: m15-altered
 stylesheet_version: 2026-09-13
 set_info:
@@ -171,7 +171,9 @@ card:
 	copyright_3: 
 card:
 	has_styling: false
-	notes: fullart
+	notes:
+		fullart
+		!update nerfed: Was 1 life.
 	uid: 02316966260454861296038082265380
 	linked_card_1: 
 	linked_card_2: 
@@ -238,7 +240,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2023-12-26 04:47:13
-	time_modified: 2024-03-23 20:34:50
+	time_modified: 2026-11-29 14:22:22
 	name: Soli Fortress
 	image: image50.png
 	image_2: 
@@ -248,7 +250,7 @@ card:
 	sub_type: <word-list-land>Satrapy</word-list-land><soft><atom-sep> </atom-sep></soft><word-list-land></word-list-land>
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Soli Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Soli Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Soli Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Soli Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>W</sym-auto>.”
 	flavor_text:
 		<i-flavor>“The <error-spelling:en_US>sunbird</error-spelling:en_US> seeks a new bower when its nest tears asunder. I am Hope, I have heard this city’s pleas, and I will guide it to safety if all else falls.”<soft-line>
@@ -262,7 +264,9 @@ card:
 	copyright_3: 
 card:
 	has_styling: false
-	notes: fullart
+	notes:
+		fullart
+		!update nerfed: Was 1 life.
 	uid: 75115999265430721073093223406447
 	linked_card_1: 
 	linked_card_2: 
@@ -329,7 +333,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2023-12-26 04:47:13
-	time_modified: 2024-03-23 20:35:03
+	time_modified: 2026-11-29 14:22:15
 	name: Nizev Fortress
 	image: image65.png
 	image_2: 
@@ -339,7 +343,7 @@ card:
 	sub_type: <word-list-land>Satrapy</word-list-land><soft><atom-sep> </atom-sep></soft><word-list-land></word-list-land>
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Nizev Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Nizev Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Nizev Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Nizev Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>U</sym-auto>.”
 	flavor_text:
 		<i-flavor>“Rest, wanderers! Here lies your worth—for I am Truth, and under my wings distrust is but a distant memory.”<soft-line>
@@ -353,7 +357,9 @@ card:
 	copyright_3: 
 card:
 	has_styling: false
-	notes: fullart
+	notes:
+		fullart
+		!update nerfed: Was 1 life.
 	uid: 14919417549696502760878721210430
 	linked_card_1: 
 	linked_card_2: 
@@ -420,7 +426,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2023-12-26 04:47:13
-	time_modified: 2024-03-23 20:22:27
+	time_modified: 2026-11-29 14:22:09
 	name: Kaneh Fortress
 	image: image29.png
 	image_2: 
@@ -430,7 +436,7 @@ card:
 	sub_type: <word-list-land>Satrapy</word-list-land><soft><atom-sep> </atom-sep></soft><word-list-land></word-list-land>
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Kaneh Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Kaneh Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Kaneh Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Kaneh Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>B</sym-auto>.”
 	flavor_text:
 		<i-flavor>“Sure, call it callous if you want. I prefer ‘<error-spelling:en_US>efficient’</error-spelling:en_US>; I am Will, after all, and only a single will in a prosperous society comes out on top.”<soft-line>
@@ -444,7 +450,9 @@ card:
 	copyright_3: 
 card:
 	has_styling: false
-	notes: fullart
+	notes:
+		fullart
+		!update nerfed: Was 1 life.
 	uid: 82643032503252572686401103630149
 	linked_card_1: 
 	linked_card_2: 
@@ -511,7 +519,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2023-12-26 04:47:13
-	time_modified: 2024-03-23 20:22:10
+	time_modified: 2026-11-29 14:21:49
 	name: Avaz Fortress
 	image: image3.png
 	image_2: 
@@ -521,7 +529,7 @@ card:
 	sub_type: <word-list-land>Satrapy</word-list-land><soft><atom-sep> </atom-sep></soft><word-list-land></word-list-land>
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Avaz Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Avaz Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Avaz Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Avaz Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>R</sym-auto>.”
 	flavor_text:
 		<i-flavor>“Feed the forges with copper and iron; triple the gate guardians if you must. I am Might and I will not see us scoured so easily.”<soft-line>
@@ -535,7 +543,9 @@ card:
 	copyright_3: 
 card:
 	has_styling: false
-	notes: fullart
+	notes:
+		fullart
+		!update nerfed: Was 1 life.
 	uid: 18864100044877999968596282248220
 	linked_card_1: 
 	linked_card_2: 
@@ -602,7 +612,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2023-12-26 04:47:13
-	time_modified: 2024-03-23 20:18:53
+	time_modified: 2026-11-29 14:22:03
 	name: Danaj Fortress
 	image: image58.png
 	image_2: 
@@ -612,7 +622,7 @@ card:
 	sub_type: <word-list-land>Satrapy</word-list-land><soft><atom-sep> </atom-sep></soft><word-list-land></word-list-land>
 	rarity: uncommon
 	rule_text:
-		As <atom-cardname><nospellcheck>Danaj Fortress</nospellcheck></atom-cardname> enters, you may pay 1 life. If you don’t, <atom-cardname><nospellcheck>Danaj Fortress</nospellcheck></atom-cardname> enters tapped.
+		As <atom-cardname><nospellcheck>Danaj Fortress</nospellcheck></atom-cardname> enters, you may pay 2 life. If you don’t, <atom-cardname><nospellcheck>Danaj Fortress</nospellcheck></atom-cardname> enters tapped.
 		<error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Satrapies</error-spelling:en_US:/magic.mse-game/dictionary/magic-words> you control have “<sym-auto>T</sym-auto>: Add <sym-auto>G</sym-auto>.”
 	flavor_text:
 		<i-flavor>“Why risk extending a blossom of aid when it is so easily <error-spelling:en_US>shorn</error-spelling:en_US>? As long as I am Life, so too must we flourish—if needs be, in solitude.”<soft-line>
@@ -6568,7 +6578,6 @@ card:
 	notes:
 		fullart
 		battle
-
 	uid: 74214278627483407032100953825870
 	linked_card_1: 
 	linked_card_2: 
@@ -10799,9 +10808,7 @@ card:
 		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
-	notes:
-		Offcolor Flashback Cycle
-
+	notes: Offcolor Flashback Cycle
 	uid: 10327572098682398960282389640436
 	linked_card_1: 
 	linked_card_2: 
@@ -23782,7 +23789,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -23957,7 +23964,7 @@ card:
 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -24133,7 +24140,7 @@ card:
 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -24308,7 +24315,7 @@ card:
 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -24483,7 +24490,7 @@ card:
 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -24658,7 +24665,7 @@ card:
 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -24836,7 +24843,7 @@ card:
 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -31125,7 +31132,7 @@ card:
 	vorthos_box: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-06
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: fullart
 	uid: 81948225268714264876739246069003
@@ -31214,7 +31221,7 @@ card:
 	copyright_3: ™ & © 2023 Wizards of the Coast
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-06
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: fullart
 	uid: 02828073216916771256177742463097
@@ -31302,7 +31309,7 @@ card:
 	copyright_3: ™ & © 2023 Wizards of the Coast
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-06
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: fullart
 	uid: 11228606854992560217429416145267
@@ -31391,7 +31398,7 @@ card:
 	copyright_3: ™ & © 2023 Wizards of the Coast
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-06
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: fullart
 	uid: 57111972388197553941550861285787
@@ -32096,7 +32103,7 @@ card:
 	vorthos_box: 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -32275,7 +32282,7 @@ card:
 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-06
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: fullart
 	uid: 60631127864979495810239699905387
@@ -32728,7 +32735,7 @@ card:
 	vorthos_box: She/her
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three
@@ -32906,7 +32913,7 @@ card:
 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-18
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three

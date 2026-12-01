@@ -68312,7 +68312,7 @@
      "manaCost": "{1}{G}",
      "identifiers": {
       "scryfallId": 1530,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Aleud Pathfinder",
      "number": "150",
@@ -68325,7 +68325,7 @@
       "Elf",
       "Warrior"
      ],
-     "text": "Frenzy 1 (Whenever this creature attacks and isn't blocked, it gets +1/+0 until end of turn.)\nWhenever Aleud Pathfinder becomes blocked, untap up to two lands you control.",
+     "text": "Frenzy 2 (Whenever this creature attacks and isn't blocked, it gets +2/+0 until end of turn.)\nWhenever Aleud Pathfinder becomes blocked, untap up to two lands you control.",
      "toughness": "3",
      "type": "Creature — Elf Warrior",
      "types": [
@@ -74555,7 +74555,7 @@
      "manaCost": "{4}{U}{U}",
      "identifiers": {
       "scryfallId": 1668,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Reflected Moment",
      "number": "60",
@@ -74563,7 +74563,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead. Shuffle Reflected Moment into its owner's main library.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
+     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead.\nExile Reflected Moment.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
      "type": "Sorcery",
      "types": [
       "Sorcery"
@@ -139637,7 +139637,7 @@
      "manaCost": "{1}{R}",
      "identifiers": {
       "scryfallId": 3065,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Bundan Firebrand // Kanlan Jaded",
      "faceName": "Bundan Firebrand",
@@ -139656,7 +139656,7 @@
       "Human",
       "Warrior"
      ],
-     "text": "First strike\nAscend {1}{B} ({1}{B}: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "First strike\nAspire {1}{B} ({1}{B}: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "1",
      "type": "Creature — Human Warrior",
      "types": [
@@ -139669,10 +139669,10 @@
     },
     {
      "artist": "drigzabot",
-     "convertedManaCost": 2,
-     "faceConvertedManaCost": 2,
-     "manaValue": 2,
-     "faceManaValue": 2,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "B"
      ],
@@ -139694,7 +139694,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 3065,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Bundan Firebrand // Kanlan Jaded",
      "faceName": "Kanlan Jaded",
@@ -139798,7 +139798,7 @@
      "manaCost": "{1}{B}",
      "identifiers": {
       "scryfallId": 3067,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Callous Ritualist // Heartless Angel",
      "faceName": "Callous Ritualist",
@@ -139817,7 +139817,7 @@
       "Human",
       "Wizard"
      ],
-     "text": "Ascend—{W}{B}, Discard a card, Sacrifice a creature, Exile a creature card from your graveyard. ({W}{B}, Discard a card, Sacrifice a creature, Exile a creature card from your graveyard: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "Aspire—{W}{B}, Discard a card, Sacrifice a creature, Exile a creature card from your graveyard. ({W}{B}, Discard a card, Sacrifice a creature, Exile a creature card from your graveyard: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "2",
      "type": "Creature — Human Wizard",
      "types": [
@@ -139830,10 +139830,10 @@
     },
     {
      "artist": "Artozi",
-     "convertedManaCost": 2,
-     "faceConvertedManaCost": 2,
-     "manaValue": 2,
-     "faceManaValue": 2,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "W",
       "B"
@@ -139856,7 +139856,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 3067,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Callous Ritualist // Heartless Angel",
      "faceName": "Heartless Angel",
@@ -140131,7 +140131,7 @@
      "manaCost": "{1}{U}",
      "identifiers": {
       "scryfallId": 3073,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Danawan Wanderer // Punan Trailblazer",
      "faceName": "Danawan Wanderer",
@@ -140149,7 +140149,7 @@
      "subtypes": [
       "Human"
      ],
-     "text": "When Danawan Wanderer enters, you may tap or untap target creature.\nAscend {2}{G} ({2}{G}: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "When Danawan Wanderer enters, you may tap or untap target creature.\nAspire {2}{G} ({2}{G}: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "1",
      "type": "Creature — Human",
      "types": [
@@ -140162,10 +140162,10 @@
     },
     {
      "artist": "BillCreative",
-     "convertedManaCost": 2,
-     "faceConvertedManaCost": 2,
-     "manaValue": 2,
-     "faceManaValue": 2,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "G"
      ],
@@ -140187,7 +140187,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 3073,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Danawan Wanderer // Punan Trailblazer",
      "faceName": "Punan Trailblazer",
@@ -141391,7 +141391,7 @@
      "manaCost": "{2}{U}",
      "identifiers": {
       "scryfallId": 3100,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Horizon Gazer // Weathered Pilgrim",
      "faceName": "Horizon Gazer",
@@ -141410,7 +141410,7 @@
       "Human",
       "Scout"
      ],
-     "text": "When Horizon Gazer enters, reveal the top two cards of your library. Put a noncreature card revealed this way into your hand and the rest into your graveyard.\nAscend {3}{G} ({3}{G}: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "When Horizon Gazer enters, reveal the top two cards of your library. Put a noncreature card revealed this way into your hand and the rest into your graveyard.\nAspire {3}{G} ({3}{G}: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "1",
      "type": "Creature — Human Scout",
      "types": [
@@ -141423,10 +141423,10 @@
     },
     {
      "artist": "JackMurray",
-     "convertedManaCost": 3,
-     "faceConvertedManaCost": 3,
-     "manaValue": 3,
-     "faceManaValue": 3,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "G"
      ],
@@ -141448,7 +141448,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 3100,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Horizon Gazer // Weathered Pilgrim",
      "faceName": "Weathered Pilgrim",
@@ -141593,7 +141593,7 @@
      "manaCost": "{1}{G}",
      "identifiers": {
       "scryfallId": 3103,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Kin of the Rainforest // Desperate Ravager",
      "faceName": "Kin of the Rainforest",
@@ -141612,7 +141612,7 @@
       "Human",
       "Druid"
      ],
-     "text": "When Kin of the Rainforest enters, you may put a land card from your hand onto the battlefield.\nAscend {1}{R} ({1}{R}: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "When Kin of the Rainforest enters, you may put a land card from your hand onto the battlefield.\nAspire {1}{R} ({1}{R}: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "1",
      "type": "Creature — Human Druid",
      "types": [
@@ -141625,10 +141625,10 @@
     },
     {
      "artist": "Solaice",
-     "convertedManaCost": 2,
-     "faceConvertedManaCost": 2,
-     "manaValue": 2,
-     "faceManaValue": 2,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "R"
      ],
@@ -141650,7 +141650,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 3103,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Kin of the Rainforest // Desperate Ravager",
      "faceName": "Desperate Ravager",
@@ -141800,7 +141800,7 @@
      "manaCost": "{1}{R}{R}",
      "identifiers": {
       "scryfallId": 3106,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Leyline Tracer // Wanderer of Oblivion",
      "faceName": "Leyline Tracer",
@@ -141819,7 +141819,7 @@
       "Human",
       "Shaman"
      ],
-     "text": "Whenever Leyline Tracer attacks, exile the top card of your library. Until end of turn, you may play that card.\nAscend—{B}, Discard two cards. ({B}, Discard two cards: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "Whenever Leyline Tracer attacks, exile the top card of your library. Until end of turn, you may play that card.\nAspire—{B}, Discard two cards. ({B}, Discard two cards: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "1",
      "type": "Creature — Human Shaman",
      "types": [
@@ -141832,10 +141832,10 @@
     },
     {
      "artist": "blazewu",
-     "convertedManaCost": 3,
-     "faceConvertedManaCost": 3,
-     "manaValue": 3,
-     "faceManaValue": 3,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "B"
      ],
@@ -141857,7 +141857,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 3106,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Leyline Tracer // Wanderer of Oblivion",
      "faceName": "Wanderer of Oblivion",
@@ -142633,7 +142633,7 @@
      "manaCost": "{W}",
      "identifiers": {
       "scryfallId": 3123,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Patient Ascetic // Graceful Angel",
      "faceName": "Patient Ascetic",
@@ -142652,7 +142652,7 @@
       "Human",
       "Monk"
      ],
-     "text": "Defender\nAscend {1}{W}{W} ({1}{W}{W}: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "Defender\nAspire {1}{W}{W} ({1}{W}{W}: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "3",
      "type": "Creature — Human Monk",
      "types": [
@@ -142665,10 +142665,10 @@
     },
     {
      "artist": "puimun",
-     "convertedManaCost": 1,
-     "faceConvertedManaCost": 1,
-     "manaValue": 1,
-     "faceManaValue": 1,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "W"
      ],
@@ -142689,7 +142689,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 3123,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Patient Ascetic // Graceful Angel",
      "faceName": "Graceful Angel",
@@ -143248,7 +143248,7 @@
      "manaCost": "{3}{G}{G}",
      "identifiers": {
       "scryfallId": 3135,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Savants of the Ley // Tyrants of Bundan",
      "faceName": "Savants of the Ley",
@@ -143267,7 +143267,7 @@
       "Human",
       "Shaman"
      ],
-     "text": "Untap all creatures and lands you control during each other player's untap step.\nAscend {4}{R}{R}{R} ({4}{R}{R}{R}: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "Untap all creatures and lands you control during each other player's untap step.\nAspire {4}{R}{R}{R} ({4}{R}{R}{R}: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "3",
      "type": "Creature — Human Shaman",
      "types": [
@@ -143280,10 +143280,10 @@
     },
     {
      "artist": "Dominik Mayer",
-     "convertedManaCost": 5,
-     "faceConvertedManaCost": 5,
-     "manaValue": 5,
-     "faceManaValue": 5,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "R"
      ],
@@ -143305,7 +143305,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 3135,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Savants of the Ley // Tyrants of Bundan",
      "faceName": "Tyrants of Bundan",
@@ -481342,7 +481342,7 @@
      "manaCost": "{1}{U}",
      "identifiers": {
       "scryfallId": 12656,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Ethersketch Blueprints // Etherwrought Figurehead",
      "faceName": "Ethersketch Blueprints",
@@ -481359,7 +481359,7 @@
      "subtypes": [
       "Clue"
      ],
-     "text": "When Ethersketch Blueprints enters, create a 1/1 blue Thopter artifact creature token with flying.\n{2}, Sacrifice Ethersketch Blueprints: Draw a card.\nMonument {5}{B}{B} (You may cast this transformed from your graveyard for its monument cost. Exile it if it would leave the battlefield or not resolve.)\nAscend {4}{W} ({4}{W}: Exile this permanent, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "When Ethersketch Blueprints enters, create a 1/1 blue Thopter artifact creature token with flying.\n{2}, Sacrifice Ethersketch Blueprints: Draw a card.\nMonument {5}{B}{B} (You may cast this transformed from your graveyard for its monument cost. Exile it if it would leave the battlefield or not resolve.)\nAspire {4}{W} ({4}{W}: Exile this permanent, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "type": "Artifact — Clue",
      "types": [
       "Artifact"
@@ -481371,10 +481371,10 @@
     },
     {
      "artist": "Peter Mohrbacher",
-     "convertedManaCost": 2,
-     "faceConvertedManaCost": 2,
-     "manaValue": 2,
-     "faceManaValue": 2,
+     "convertedManaCost": 0,
+     "faceConvertedManaCost": 0,
+     "manaValue": 0,
+     "faceManaValue": 0,
      "colors": [
       "W",
       "B"
@@ -481398,7 +481398,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 12656,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Ethersketch Blueprints // Etherwrought Figurehead",
      "faceName": "Etherwrought Figurehead",
@@ -483097,7 +483097,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 12579,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Humble Hamlet // Naxila, the Blessed City",
      "faceName": "Humble Hamlet",
@@ -483111,7 +483111,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "{T}: Add {C}.\nAscend—Tap ten untapped permanents you control. (Tap ten untapped permanents you control: Exile this land, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "{T}: Add {C}.\nAspire—Tap ten untapped permanents you control. (Tap ten untapped permanents you control: Exile this land, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "type": "Land",
      "types": [
       "Land"
@@ -483143,7 +483143,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 12579,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Humble Hamlet // Naxila, the Blessed City",
      "faceName": "Naxila, the Blessed City",
@@ -620766,7 +620766,7 @@
      "manaCost": "{1}{W}",
      "identifiers": {
       "scryfallId": 16191,
-      "multiverseId": 20260830
+      "multiverseId": 20261030
      },
      "name": "Nebula's Blessing",
      "number": "25",
@@ -621434,7 +621434,7 @@
      "manaCost": "{1}{W}",
      "identifiers": {
       "scryfallId": 16356,
-      "multiverseId": 20260830
+      "multiverseId": 20261030
      },
      "name": "On Repeat",
      "number": "28",
@@ -621745,7 +621745,7 @@
      "manaCost": "{2/G}{2/G}{2/G}",
      "identifiers": {
       "scryfallId": 16422,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Operative SPORTY",
      "number": "180",
@@ -621757,7 +621757,7 @@
      "subtypes": [
       "Elemental"
      ],
-     "text": "Ward {3}\nWhenever Operative SPORTY attacks or you cast a blue or black spell, put a +1/+1 counter on Operative SPORTY.",
+     "text": "Ward {2}\nWhenever Operative SPORTY attacks or you cast a blue or black spell, put a +1/+1 counter on Operative SPORTY.",
      "toughness": "4",
      "type": "Artifact Creature — Elemental",
      "types": [
@@ -623034,7 +623034,7 @@
      "manaCost": "{U}{R}{W}",
      "identifiers": {
       "scryfallId": 16230,
-      "multiverseId": 20260830
+      "multiverseId": 20261030
      },
      "name": "Remi Amber, Slyten Specialist // Remi Amber, Unlimited",
      "faceName": "Remi Amber, Slyten Specialist",
@@ -623096,7 +623096,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 16230,
-      "multiverseId": 20260830
+      "multiverseId": 20261030
      },
      "name": "Remi Amber, Slyten Specialist // Remi Amber, Unlimited",
      "faceName": "Remi Amber, Unlimited",
@@ -697298,7 +697298,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 19008,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Avaz Fortress",
      "number": "275",
@@ -697309,7 +697309,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Avaz Fortress enters, you may pay 1 life. If you don't, Avaz Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {R}.”",
+     "text": "As Avaz Fortress enters, you may pay 2 life. If you don't, Avaz Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {R}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -699539,7 +699539,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 19054,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Danaj Fortress",
      "number": "279",
@@ -699550,7 +699550,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Danaj Fortress enters, you may pay 1 life. If you don't, Danaj Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {G}.”",
+     "text": "As Danaj Fortress enters, you may pay 2 life. If you don't, Danaj Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {G}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -703524,7 +703524,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 19134,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Kaneh Fortress",
      "number": "282",
@@ -703535,7 +703535,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Kaneh Fortress enters, you may pay 1 life. If you don't, Kaneh Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {B}.”",
+     "text": "As Kaneh Fortress enters, you may pay 2 life. If you don't, Kaneh Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {B}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -704888,7 +704888,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 19159,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Nizev Fortress",
      "number": "285",
@@ -704899,7 +704899,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Nizev Fortress enters, you may pay 1 life. If you don't, Nizev Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {U}.”",
+     "text": "As Nizev Fortress enters, you may pay 2 life. If you don't, Nizev Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {U}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -708478,7 +708478,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 19228,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Soli Fortress",
      "number": "288",
@@ -708489,7 +708489,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Soli Fortress enters, you may pay 1 life. If you don't, Soli Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {W}.”",
+     "text": "As Soli Fortress enters, you may pay 2 life. If you don't, Soli Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {W}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -760855,7 +760855,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 21041,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Avaz Fortress_G5L",
      "number": "264",
@@ -760866,7 +760866,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Avaz Fortress enters, you may pay 1 life. If you don't, Avaz Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {R}.”",
+     "text": "As Avaz Fortress enters, you may pay 2 life. If you don't, Avaz Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {R}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -761910,7 +761910,7 @@
      "manaCost": "{1}{G}{U}{R}",
      "identifiers": {
       "scryfallId": 21065,
-      "multiverseId": 20260931
+      "multiverseId": 20261030
      },
      "name": "Call to Wander",
      "number": "212",
@@ -761918,7 +761918,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "Draw a card for each differently named land you control. Then discard two cards.",
+     "text": "Look at the top X cards of your library, where X is the number of differently named land you control. Put up to three into your hand and the rest on the bottom in a random order.",
      "type": "Sorcery",
      "types": [
       "Sorcery"
@@ -762905,7 +762905,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 21088,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Danaj Fortress_G5L",
      "number": "269",
@@ -762916,7 +762916,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Danaj Fortress enters, you may pay 1 life. If you don't, Danaj Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {G}.”",
+     "text": "As Danaj Fortress enters, you may pay 2 life. If you don't, Danaj Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {G}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -765970,7 +765970,7 @@
      "manaCost": "{2}",
      "identifiers": {
       "scryfallId": 21155,
-      "multiverseId": 20260931
+      "multiverseId": 20261030
      },
      "name": "Ic, Seeker of Elsewheres",
      "number": "254",
@@ -766329,7 +766329,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 21163,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Kaneh Fortress_G5L",
      "number": "274",
@@ -766340,7 +766340,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Kaneh Fortress enters, you may pay 1 life. If you don't, Kaneh Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {B}.”",
+     "text": "As Kaneh Fortress enters, you may pay 2 life. If you don't, Kaneh Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {B}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -767868,7 +767868,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 21197,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Nizev Fortress_G5L",
      "number": "277",
@@ -767879,7 +767879,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Nizev Fortress enters, you may pay 1 life. If you don't, Nizev Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {U}.”",
+     "text": "As Nizev Fortress enters, you may pay 2 life. If you don't, Nizev Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {U}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -769967,7 +769967,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 21245,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Seat of Power",
      "number": "281",
@@ -769978,7 +769978,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "Seat of Power and other Satrapies you control have “When this land enters, if you control two or more other Satrapies, you gain 1 life.”\n{T}: Add {C}.",
+     "text": "Satrapies you control have “When this land enters tapped, you gain 1 life.”\n{T}: Add {C}.",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -770934,7 +770934,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 21266,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Soli Fortress_G5L",
      "number": "283",
@@ -770945,7 +770945,7 @@
      "subtypes": [
       "Satrapy"
      ],
-     "text": "As Soli Fortress enters, you may pay 1 life. If you don't, Soli Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {W}.”",
+     "text": "As Soli Fortress enters, you may pay 2 life. If you don't, Soli Fortress enters the battlefield tapped.\nSatrapies you control have “{T}: Add {W}.”",
      "type": "Land — Satrapy",
      "types": [
       "Land"
@@ -824669,7 +824669,7 @@
      "manaCost": "{W}",
      "identifiers": {
       "scryfallId": 10011,
-      "multiverseId": 20260631
+      "multiverseId": 20261030
      },
      "name": "Patient Ascetic_MS1 // Graceful Angel_MS1",
      "faceName": "Patient Ascetic_MS1",
@@ -824688,7 +824688,7 @@
       "Human",
       "Monk"
      ],
-     "text": "Defender\nAscend {1}{W}{W} ({1}{W}{W}: Exile this creature, then return it to the battlefield transformed. Ascend only as a sorcery.)",
+     "text": "Defender\nAspire {1}{W}{W} ({1}{W}{W}: Exile this creature, then return it to the battlefield transformed. Aspire only as a sorcery.)",
      "toughness": "3",
      "type": "Creature — Human Monk",
      "types": [
@@ -824725,7 +824725,7 @@
      "manaCost": "",
      "identifiers": {
       "scryfallId": 10011,
-      "multiverseId": 20260631
+      "multiverseId": 20261030
      },
      "name": "Patient Ascetic_MS1 // Graceful Angel_MS1",
      "faceName": "Graceful Angel_MS1",
@@ -825510,7 +825510,7 @@
      "manaCost": "{4}{U}{U}",
      "identifiers": {
       "scryfallId": 10026,
-      "multiverseId": 20260631
+      "multiverseId": 20261030
      },
      "name": "Reflected Moment_MS1",
      "number": "56",
@@ -825518,7 +825518,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead. Shuffle Reflected Moment into its owner's main library.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
+     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead.\nExile Reflected Moment.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
      "type": "Sorcery",
      "types": [
       "Sorcery"
@@ -922849,7 +922849,7 @@
      "manaCost": "{4}{U}{U}",
      "identifiers": {
       "scryfallId": 19574,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Reflected Moment_MC25",
      "number": "93",
@@ -922857,7 +922857,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead. Shuffle Reflected Moment into its owner's main library.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
+     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead.\nExile Reflected Moment.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
      "type": "Sorcery",
      "types": [
       "Sorcery"
@@ -956029,7 +956029,7 @@
      "manaCost": "{4}{U}{U}",
      "identifiers": {
       "scryfallId": 20380,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Reflected Moment_MPS_MSE",
      "number": "150",
@@ -956037,7 +956037,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead. Shuffle Reflected Moment into its owner's main library.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
+     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead.\nExile Reflected Moment.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
      "type": "Sorcery",
      "types": [
       "Sorcery"
@@ -958326,6 +958326,55 @@
      "uuid": "What Lurks Beyond_MPS_MSE"
     },
     {
+     "artist": "Reza Afshar",
+     "convertedManaCost": 3,
+     "faceConvertedManaCost": 3,
+     "manaValue": 3,
+     "faceManaValue": 3,
+     "colors": [
+      "G",
+      "U"
+     ],
+     "colorIdentity": [
+      "G",
+      "U"
+     ],
+     "designer": "Pipsqueak",
+     "flavor": "",
+     "frameType": "normal-champion",
+     "frameVersion": "2015",
+     "id": "Xenoflora Expert_MPS_MSE",
+     "imageName": "xenoflora expert_mps_mse",
+     "layout": "normal",
+     "legalities": {
+      "msem": "Legal",
+      "msedh": "Legal"
+     },
+     "manaCost": "{1}{G}{U}",
+     "identifiers": {
+      "scryfallId": 22914,
+      "multiverseId": 0
+     },
+     "name": "Xenoflora Expert_MPS_MSE",
+     "number": "173",
+     "power": "1",
+     "rarity": "special",
+     "relatedCards": {
+      "spellbook": []
+     },
+     "subtypes": [
+      "Human",
+      "Scout"
+     ],
+     "text": "You may play an additional land each turn.\nWhenever a player plays a land, that player draws a card.",
+     "toughness": "4",
+     "type": "Creature — Human Scout",
+     "types": [
+      "Creature"
+     ],
+     "uuid": "Xenoflora Expert_MPS_MSE"
+    },
+    {
      "artist": "Mauricio Cid",
      "convertedManaCost": 3,
      "faceConvertedManaCost": 3,
@@ -958373,8 +958422,8 @@
      "uuid": "Yatiri del Carnaval_MPS_MSE"
     }
    ],
-   "baseSetSize": 170,
-   "totalSetSize": 170,
+   "baseSetSize": 171,
+   "totalSetSize": 171,
    "cardsphereSetId": 18,
    "isFoilOnly": false,
    "isOnlineOnly": false,
@@ -963680,7 +963729,7 @@
      "manaCost": "{4}{U}{U}",
      "identifiers": {
       "scryfallId": 20383,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Reflected Moment_CHAMPIONS",
      "number": "150",
@@ -963688,7 +963737,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead. Shuffle Reflected Moment into its owner's main library.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
+     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead.\nExile Reflected Moment.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
      "type": "Sorcery",
      "types": [
       "Sorcery"
@@ -965975,10 +966024,59 @@
       "Sorcery"
      ],
      "uuid": "What Lurks Beyond_CHAMPIONS"
+    },
+    {
+     "artist": "Reza Afshar",
+     "convertedManaCost": 3,
+     "faceConvertedManaCost": 3,
+     "manaValue": 3,
+     "faceManaValue": 3,
+     "colors": [
+      "G",
+      "U"
+     ],
+     "colorIdentity": [
+      "G",
+      "U"
+     ],
+     "designer": "Pipsqueak",
+     "flavor": "",
+     "frameType": "normal",
+     "frameVersion": "2015",
+     "id": "Xenoflora Expert_CHAMPIONS",
+     "imageName": "xenoflora expert_champions",
+     "layout": "normal",
+     "legalities": {
+      "msem": "Legal",
+      "msedh": "Legal"
+     },
+     "manaCost": "{1}{G}{U}",
+     "identifiers": {
+      "scryfallId": 22915,
+      "multiverseId": 0
+     },
+     "name": "Xenoflora Expert_CHAMPIONS",
+     "number": "173",
+     "power": "1",
+     "rarity": "mythic",
+     "relatedCards": {
+      "spellbook": []
+     },
+     "subtypes": [
+      "Human",
+      "Scout"
+     ],
+     "text": "You may play an additional land each turn.\nWhenever a player plays a land, that player draws a card.",
+     "toughness": "4",
+     "type": "Creature — Human Scout",
+     "types": [
+      "Creature"
+     ],
+     "uuid": "Xenoflora Expert_CHAMPIONS"
     }
    ],
-   "baseSetSize": 169,
-   "totalSetSize": 169,
+   "baseSetSize": 170,
+   "totalSetSize": 170,
    "cardsphereSetId": 51,
    "isFoilOnly": false,
    "isOnlineOnly": false,
@@ -1017951,7 +1018049,7 @@
      "manaCost": "{4}{U}{U}",
      "identifiers": {
       "scryfallId": 11012,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Reflected Moment (SL139)",
      "number": "1181",
@@ -1017959,7 +1018057,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead. Shuffle Reflected Moment into its owner's main library.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
+     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead.\nExile Reflected Moment.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
      "type": "Sorcery",
      "types": [
       "Sorcery"
@@ -1017992,7 +1018090,7 @@
      "manaCost": "{4}{U}{U}",
      "identifiers": {
       "scryfallId": 19730,
-      "multiverseId": 0
+      "multiverseId": 20261030
      },
      "name": "Reflected Moment (SL154)",
      "number": "1339",
@@ -1018000,7 +1018098,7 @@
      "relatedCards": {
       "spellbook": []
      },
-     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead. Shuffle Reflected Moment into its owner's main library.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
+     "text": "Take an extra turn after this one. If this spell was cast from exile, take two extra turns after this one instead.\nExile Reflected Moment.\nProphecy {6}{U}{U} (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it's exiled.)",
      "type": "Sorcery",
      "types": [
       "Sorcery"
