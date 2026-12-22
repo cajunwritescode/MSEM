@@ -1,8 +1,8 @@
-﻿mse_version: 2.0.2
+﻿mse_version: 2.6.0
 game: magic
-game_version: 2024-10-01
+game_version: 2026-11-09
 stylesheet: m15-altered
-stylesheet_version: 2024-09-23
+stylesheet_version: 2026-12-13
 set_info:
 	copyright: 
 	set_code: Shrine
@@ -26,7 +26,9 @@ styling:
 		chop_top: 
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	magic-m15-black:
@@ -58,6 +60,10 @@ styling:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
 		promo: no
 		overlay: 
+	magic-m15-treasure-maps:
+		overlay: 
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
+		text_box_mana_symbols: magic-mana-small.mse-symbol-font
 	magic-new:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
 		overlay: 
@@ -75,7 +81,7 @@ styling:
 		overlay: 
 card:
 	stylesheet: old
-	stylesheet_version: 2024-05-29
+	stylesheet_version: 2025-10-20
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -86,6 +92,71 @@ card:
 		!design Timespiraled
 		
 		!num 1
+	uid: 64903514527594096813225297253883
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-14 01:26:46
 	time_modified: 2024-08-30 03:53:54
 	name: Wayfarer’s Shrine
@@ -107,212 +178,6 @@ card:
 	copyright_2: ™ & © 2018 Wizards of the Coast
 	copyright_3: ™ & © 2018 Wizards of the Coast
 card:
-	has_styling: false
-	notes:
-		!hidetag (Jidai)
-		!design Timespiraled
-		!num 2
-	time_created: 2019-06-13 01:12:12
-	time_modified: 2022-01-28 18:10:01
-	extra_data:
-		magic-m15-altered:
-			vorthos_box: Jidai
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image2
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor></i-flavor>
-	power: 
-	toughness: 
-	illustrator: Jude Smith
-	custom_card_number: 002
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: 
-	copyright_2: ™ & © 2018 Wizards of the Coast
-	copyright_3: ™ & © 2018 Wizards of the Coast
-card:
-	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
-	has_styling: true
-	styling_data:
-		frames: map
-		other_options: ancestral generic mana, vorthos box
-		text_box_mana_symbols: magic-mana-small.mse-symbol-font
-		level_mana_symbols: magic-mana-large.mse-symbol-font
-		promo: no
-		overlay: 
-	notes:
-		!hidetag (Xoltan)
-		!design Timespiraled
-		!num 3
-	time_created: 2019-06-13 01:12:12
-	time_modified: 2022-01-31 18:02:11
-	extra_data:
-		magic-m15-altered:
-			vorthos_box: Xoltan
-	card_color: multicolor
-	name: Wayfarer’s Shrine
-	image: image4
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor>The temples that sit atop the Great Dragon’s library grant access to her many secrets below.</i-flavor>
-	power: 
-	toughness: 
-	illustrator: Alfven Ato
-	custom_card_number: 003
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: 
-	copyright_2: ™ & © 2018 Wizards of the Coast
-	copyright_3: ™ & © 2018 Wizards of the Coast
-card:
-	has_styling: false
-	notes:
-		!hidetag (Festenya)
-		!design Timespiraled
-		!num 4
-	time_created: 2020-04-16 01:44:31
-	time_modified: 2022-01-31 18:02:14
-	extra_data:
-		magic-m15-altered:
-			vorthos_box: Festenya
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image3
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor>The <error-spelling:en_US>Festenian</error-spelling:en_US> tourism bureau makes a fortune from their convenient offices on almost every corner.</i-flavor>
-	illustrator: Alexander Minze Thümler
-	custom_card_number: 004
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: 
-	copyright_2: 
-	copyright_3: 
-card:
-	has_styling: true
-	styling_data:
-		frames: fullart
-		other_options: auto nyx crowns, vorthos box
-		text_box_mana_symbols: magic-mana-small.mse-symbol-font
-		level_mana_symbols: magic-mana-large.mse-symbol-font
-		overlay: 
-	notes:
-		!hidetag (Nangjiao)
-		!design Timespiraled
-		!num 5
-	time_created: 2020-04-16 01:44:31
-	time_modified: 2022-01-28 18:11:32
-	extra_data:
-		magic-m15-altered:
-			vorthos_box: Nangjiao
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image13
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor></i-flavor>
-	illustrator: Taisa Kislova (DarP)
-	custom_card_number: 005
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: 
-	copyright_2: 
-	copyright_3: 
-card:
-	has_styling: true
-	styling_data:
-		chop_top: 5
-		frames: puma
-		other_options: auto nyx crowns, vorthos box
-		text_box_mana_symbols: magic-mana-small.mse-symbol-font
-		level_mana_symbols: magic-mana-large.mse-symbol-font
-		overlay: 
-	notes:
-		!hidetag (Langor)
-		!design Timespiraled
-		!num 6
-	time_created: 2020-04-16 01:44:31
-	time_modified: 2022-01-28 18:12:00
-	extra_data:
-		magic-m15-altered:
-			vorthos_box: Langor
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image5
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor>Water is the goddess of <error-spelling:en_US>Langor</error-spelling:en_US> and oases the temples where she works her miracles.</i-flavor>
-	illustrator: Alexandr Pachin
-	custom_card_number: 006
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: 
-	copyright_2: 
-	copyright_3: 
-card:
-	has_styling: false
-	notes:
-		!hidetag (Kahembo)
-		!design Timespiraled
-		!num 7
-	time_created: 2020-04-16 01:44:31
-	time_modified: 2022-01-28 18:12:35
-	extra_data:
-		magic-m15-altered:
-			vorthos_box: Kahembo
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image6
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor></i-flavor>
-	illustrator: su j Ahn
-	custom_card_number: 007
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: 
-	copyright_2: 
-	copyright_3: 
-card:
 	stylesheet: new
 	stylesheet_version: 2024-05-29
 	has_styling: true
@@ -323,6 +188,71 @@ card:
 		!hidetag (Kamigawa)
 		!design Timespiraled
 		!num 8
+	uid: 11781245404453186420272825002267
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 01:44:31
 	time_modified: 2021-12-01 00:34:43
 	card_color: land, multicolor
@@ -353,6 +283,71 @@ card:
 		!hidetag (Wilds)
 		!design Timespiraled
 		!num 9
+	uid: 47798474854261375961062328446733
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 02:31:32
 	time_modified: 2022-01-31 18:02:39
 	card_color: land, multicolor
@@ -382,6 +377,71 @@ card:
 		!hidetag (Skyrim)
 		!design Timespiraled
 		!num 10
+	uid: 94638237028326485961276340865737
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 02:31:32
 	time_modified: 2022-01-31 18:02:46
 	card_color: land, multicolor
@@ -411,6 +471,71 @@ card:
 		!hidetag (Rhyse)
 		!design Timespiraled
 		!num 11
+	uid: 59441942067764983544890891103592
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 01:44:31
 	time_modified: 2022-01-31 18:02:51
 	card_color: land, multicolor
@@ -433,11 +558,1564 @@ card:
 	copyright_2: 
 	copyright_3: 
 card:
+	stylesheet: new
+	stylesheet_version: 2024-05-29
+	has_styling: false
+	notes:
+		!hidetag (Alara)
+		!design Timespiraled
+		!num 13
+	uid: 55292277141475556275657580965581
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-04-16 11:12:12
+	time_modified: 2021-12-01 00:35:03
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image10
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	indicator: colorless
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor>Once proud monuments, the ruins of ancient <error-spelling:en_US>ziggurats</error-spelling:en_US> now serve as humble stops for wandering Knights of the Reliquary.</i-flavor>
+	illustrator: Andrew Bosley
+	custom_card_number: 
+	card_code_text: 
+	card_code_text_2: 
+	card_code_text_3: 
+	copyright: 13                                                                            Timespiraled
+	copyright_2: 
+	copyright_3: 
+card:
+	stylesheet: m15-black
+	stylesheet_version: 2024-05-27
+	has_styling: false
+	notes:
+		!hidetag (Jidai Black)
+		!design Timespiraled
+		!num 15
+	uid: 70779421206351785488036512448876
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-04-27 10:47:59
+	time_modified: 2022-01-28 18:14:02
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image7
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	indicator: land
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor></i-flavor>
+	illustrator: Margaux DOURY
+	custom_card_number: 015
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: Jidai
+	copyright_2: ™ & © 2020 Wizards of the Coast
+	copyright_3: ™ & © 2020 Wizards of the Coast
+card:
+	stylesheet: m15-black
+	stylesheet_version: 2024-05-27
+	has_styling: false
+	notes:
+		!hidetag (Yakizma Black)
+		!design Timespiraled
+		!num 18
+	uid: 68256832518961236152794187773945
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-04-27 10:47:59
+	time_modified: 2022-01-28 18:14:39
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image18
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	indicator: land
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor></i-flavor>
+	illustrator: Simon Cowell
+	custom_card_number: 018
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: Yakizma
+	copyright_2: ™ & © 2020 Wizards of the Coast
+	copyright_3: ™ & © 2020 Wizards of the Coast
+card:
+	stylesheet: m15-textless
+	stylesheet_version: 2024-09-01
+	has_styling: false
+	notes:
+		!hidetag (Ayken Saint)
+		!design Timespiraled
+		!num 23
+	uid: 33178566730320470793345522876243
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-04-16 01:44:31
+	time_modified: 2022-01-31 18:03:19
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image27
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice Wayfarer’s Shrine: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor></i-flavor>
+	illustrator: David Cofre
+	custom_card_number: 023
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: Ayken
+	copyright_2: 
+	copyright_3: 
+card:
+	stylesheet: m15-godzilla
+	stylesheet_version: 2026-09-21
+	has_styling: true
+	styling_data:
+		frame_options: no alias
+		chop_text: 3, 7,
+		remove_from_autocount: yes
+		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		center_text: never
+		overlay: 
+	notes:
+		!hidetag (Runatos)
+		!design Timespiraled
+		!num 34
+	uid: 29923902995810587484735780013119
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-07-01 00:00:00
+	time_modified: 2022-01-25 16:22:29
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image34
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text:
+		<i-flavor>“Beyond this marker lie foes you cannot prepare for. Fare thee well, traveler.”<soft-line>
+		—Rune carvings</soft-line></i-flavor>
+	illustrator: TylerEdlinArt
+	custom_card_number: 034
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: Runatos
+	copyright_2: 
+	copyright_3: 
+card:
+	stylesheet: m15-scroll-demon
+	stylesheet_version: 2024-09-01
+	has_styling: false
+	notes:
+		!hidetag (Ophorio)
+		!design Timespiraled
+		!num 36
+	uid: 24528582909124870324761184250341
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2017-03-20 07:37:45
+	time_modified: 2022-06-22 10:31:56
+	extra_data:
+		magic-m15-altered: vorthos_box: Ophorio
+	card_color: land
+	name: Wayfarer’s Shrine
+	image: image36
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor>Where once divided was now aligned, fate and freedom now intertwined.</i-flavor>
+	illustrator: Jeffrey Smith
+	custom_card_number: 036
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: Ophorio
+	copyright_2: ™ & © 2017 Wizards of the Coast
+	copyright_3: 
+card:
+	stylesheet: old
+	stylesheet_version: 2025-10-20
+	has_styling: false
+	notes:
+		!hidetag (Novea)
+		!design Timespiraled
+		!num 37
+	uid: 93539689826498032780515391985827
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2017-03-20 07:37:45
+	time_modified: 2022-06-22 10:35:04
+	extra_data:
+		magic-m15-altered: vorthos_box: Novea
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image37
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor>The shelter’s builder is unknown, but thanked all the same.</i-flavor>
+	illustrator: Thomas van den Heuvel
+	custom_card_number: 021
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: Timespiraled  Novea 37
+	copyright_2: ™ & © 2017 Wizards of the Coast
+	copyright_3: 
+card:
+	stylesheet: m15-black
+	stylesheet_version: 2024-05-27
+	has_styling: true
+	styling_data:
+		chop_top: 8,5,
+		popout_image_style: 0,0,375,523,
+		card_watermark: watermarks/KXP/usona_light.png
+		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		overlay: 
+	notes:
+		!hidetag (Usona)
+		!design Timespiraled
+		!num 40
+	uid: 54975439701454828130734079720403
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2017-03-20 07:37:45
+	time_modified: 2022-06-22 10:27:50
+	extra_data:
+		magic-m15-altered: vorthos_box: Ophorio
+		magic-m15-black:
+			vorthos_box: Usona
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image40
+	image_2: 
+	mainframe_image: mainframe_image1
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor><error-spelling:en_US>Usona’s</error-spelling:en_US> denizens grew more passive by the day, while the building storm grew ever more furious in turn.</i-flavor>
+	watermark: custom watermark card
+	illustrator: George Johnstone
+	custom_card_number: 040
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: 
+	copyright_2: ™ & © 2017 Wizards of the Coast
+	copyright_3: 
+card:
+	stylesheet: m15-future
+	stylesheet_version: 2024-06-06
+	has_styling: false
+	notes:
+		!hidetag (Skalor)
+		!design Timespiraled
+		!num 43
+	uid: 93422581639184581800079463913488
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2017-03-20 07:37:45
+	time_modified: 2022-06-22 10:58:05
+	extra_data:
+		magic-m15-altered: vorthos_box: Ophorio
+		magic-m15-future:
+			vorthos_box: Skalor
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image43
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor>“Run faster. Jump higher. Pay up.”</i-flavor>
+	watermark: custom watermark one
+	illustrator: Yujin Choo
+	custom_card_number: 043
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: 
+	copyright_2: ™ & © 2017 Wizards of the Coast
+	copyright_3: 
+card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
+	has_styling: false
+	notes:
+		!hidetag (Jidai)
+		!design Timespiraled
+		!num 2
+	uid: 13790874187753064221709412108762
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2019-06-13 01:12:12
+	time_modified: 2022-01-28 18:10:01
+	extra_data:
+		magic-m15-altered:
+			vorthos_box: Jidai
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image2
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor></i-flavor>
+	power: 
+	toughness: 
+	illustrator: Jude Smith
+	custom_card_number: 002
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: 
+	copyright_2: ™ & © 2018 Wizards of the Coast
+	copyright_3: ™ & © 2018 Wizards of the Coast
+	vorthos_box: Jidai
+card:
+	stylesheet: m15-treasure-maps
+	stylesheet_version: 2026-09-06
+	has_styling: false
+	notes:
+		!hidetag (Xoltan)
+		!design Timespiraled
+		!num 3
+	uid: 47675078173999241660194534889695
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2019-06-13 01:12:12
+	time_modified: 2022-01-31 18:02:11
+	extra_data:
+		magic-m15-altered:
+			vorthos_box: Xoltan
+	card_color: multicolor
+	name: Wayfarer’s Shrine
+	image: image4
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor>The temples that sit atop the Great Dragon’s library grant access to her many secrets below.</i-flavor>
+	power: 
+	toughness: 
+	illustrator: Alfven Ato
+	custom_card_number: 003
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: 
+	copyright_2: ™ & © 2018 Wizards of the Coast
+	copyright_3: ™ & © 2018 Wizards of the Coast
+	vorthos_box: Xoltan
+card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
+	has_styling: false
+	notes:
+		!hidetag (Festenya)
+		!design Timespiraled
+		!num 4
+	uid: 59144142072493070868916483978200
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-04-16 01:44:31
+	time_modified: 2022-01-31 18:02:14
+	extra_data:
+		magic-m15-altered:
+			vorthos_box: Festenya
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image3
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor>The <error-spelling:en_US>Festenian</error-spelling:en_US> tourism bureau makes a fortune from their convenient offices on almost every corner.</i-flavor>
+	illustrator: Alexander Minze Thümler
+	custom_card_number: 004
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: 
+	copyright_2: 
+	copyright_3: 
+	vorthos_box: Festenya
+card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
+	has_styling: true
+	styling_data:
+		frames: fullart
+		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
+		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
+		level_mana_symbols: magic-mana-large.mse-symbol-font
+		overlay: 
+	notes:
+		!hidetag (Nangjiao)
+		!design Timespiraled
+		!num 5
+	uid: 99343575536612775208286825632320
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-04-16 01:44:31
+	time_modified: 2022-01-28 18:11:32
+	extra_data:
+		magic-m15-altered:
+			vorthos_box: Nangjiao
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image13
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor></i-flavor>
+	illustrator: Taisa Kislova (DarP)
+	custom_card_number: 005
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: 
+	copyright_2: 
+	copyright_3: 
+	vorthos_box: Nangjiao
+card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
+	has_styling: true
+	styling_data:
+		chop_top: 5
+		frames: puma
+		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
+		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
+		level_mana_symbols: magic-mana-large.mse-symbol-font
+		overlay: 
+	notes:
+		!hidetag (Langor)
+		!design Timespiraled
+		!num 6
+	uid: 59874007437638107981244528561381
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-04-16 01:44:31
+	time_modified: 2022-01-28 18:12:00
+	extra_data:
+		magic-m15-altered:
+			vorthos_box: Langor
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image5
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor>Water is the goddess of <error-spelling:en_US>Langor</error-spelling:en_US> and oases the temples where she works her miracles.</i-flavor>
+	illustrator: Alexandr Pachin
+	custom_card_number: 006
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: 
+	copyright_2: 
+	copyright_3: 
+	vorthos_box: Langor
+card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
+	has_styling: false
+	notes:
+		!hidetag (Kahembo)
+		!design Timespiraled
+		!num 7
+	uid: 84558926074502070319267266744970
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
+	time_created: 2020-04-16 01:44:31
+	time_modified: 2022-01-28 18:12:35
+	extra_data:
+		magic-m15-altered:
+			vorthos_box: Kahembo
+	card_color: land, multicolor
+	name: Wayfarer’s Shrine
+	image: image6
+	image_2: 
+	mainframe_image: 
+	mainframe_image_2: 
+	super_type: <word-list-type-en>Land</word-list-type-en>
+	sub_type: <word-list-land></word-list-land>
+	rarity: special
+	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
+	flavor_text: <i-flavor></i-flavor>
+	illustrator: su j Ahn
+	custom_card_number: 007
+	card_code_text: Timespiraled
+	card_code_text_2: Timespiraled
+	card_code_text_3: Timespiraled
+	copyright: 
+	copyright_2: 
+	copyright_3: 
+	vorthos_box: Kahembo
+card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: false
 	notes:
 		!hidetag (Glacia)
 		!design Timespiraled
 		!num 12
+	uid: 92903390705798792758954421206781
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 02:54:43
 	time_modified: 2022-01-28 18:13:31
 	extra_data:
@@ -462,53 +2140,91 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
-card:
-	stylesheet: new
-	stylesheet_version: 2024-05-29
-	has_styling: false
-	notes:
-		!hidetag (Alara)
-		!design Timespiraled
-		!num 13
-	time_created: 2020-04-16 11:12:12
-	time_modified: 2021-12-01 00:35:03
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image10
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	indicator: colorless
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor>Once proud monuments, the ruins of ancient <error-spelling:en_US>ziggurats</error-spelling:en_US> now serve as humble stops for wandering Knights of the Reliquary.</i-flavor>
-	illustrator: Andrew Bosley
-	custom_card_number: 
-	card_code_text: 
-	card_code_text_2: 
-	card_code_text_3: 
-	copyright: 13                                                                            Timespiraled
-	copyright_2: 
-	copyright_3: 
+	vorthos_box: Glacia
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 0
 		chop_bottom: 0
-		shrink_typeline_text: 
 		frames: puma
 		other_options: brown legendary vehicle pt, vorthos box
+		shrink_typeline_text: 
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Caitisan)
 		!design Timespiraled
 		!num 14
+	uid: 55974155585549815609380588861567
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2018-03-24 21:41:58
 	time_modified: 2022-01-28 18:13:53
 	extra_data:
@@ -536,42 +2252,80 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Caitisan
 card:
-	stylesheet: m15-black
-	stylesheet_version: 2024-05-27
-	has_styling: false
-	notes:
-		!hidetag (Jidai Black)
-		!design Timespiraled
-		!num 15
-	time_created: 2020-04-27 10:47:59
-	time_modified: 2022-01-28 18:14:02
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image7
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	indicator: land
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor></i-flavor>
-	illustrator: Margaux DOURY
-	custom_card_number: 015
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: Jidai
-	copyright_2: ™ & © 2020 Wizards of the Coast
-	copyright_3: ™ & © 2020 Wizards of the Coast
-card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: false
 	notes:
 		!hidetag (Maedryd)
 		!design Timespiraled
 		!num 16
+	uid: 72870449309319292064060948175047
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2019-06-13 01:12:12
 	time_modified: 2022-01-31 18:03:00
 	extra_data:
@@ -596,18 +2350,88 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2018 Wizards of the Coast
 	copyright_3: ™ & © 2018 Wizards of the Coast
+	vorthos_box: Maedryd
 card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		frames: puma
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Daisite)
 		!design Timespiraled
 		!num 17
+	uid: 27709830960950885324662548119017
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-05-05 00:32:47
 	time_modified: 2022-01-31 18:03:04
 	extra_data:
@@ -632,42 +2456,80 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2020 Wizards of the Coast
 	copyright_3: ™ & © 2020 Wizards of the Coast
+	vorthos_box: Daisite
 card:
-	stylesheet: m15-black
-	stylesheet_version: 2024-05-27
-	has_styling: false
-	notes:
-		!hidetag (Yakizma Black)
-		!design Timespiraled
-		!num 18
-	time_created: 2020-04-27 10:47:59
-	time_modified: 2022-01-28 18:14:39
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image18
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	indicator: land
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor></i-flavor>
-	illustrator: Simon Cowell
-	custom_card_number: 018
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: Yakizma
-	copyright_2: ™ & © 2020 Wizards of the Coast
-	copyright_3: ™ & © 2020 Wizards of the Coast
-card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: false
 	notes:
 		!hidetag (Vraniveer)
 		!design Timespiraled
 		!num 19
+	uid: 81781561806619622685377659919874
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 01:44:31
 	time_modified: 2022-01-28 18:15:13
 	extra_data:
@@ -692,12 +2554,80 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Vraniveer
 card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: false
 	notes:
 		!hidetag (Terra)
 		!design Timespiraled
 		!num 20
+	uid: 88225762041564539319157559660652
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 01:44:31
 	time_modified: 2022-01-28 18:15:20
 	extra_data:
@@ -724,9 +2654,10 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Terra
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5
@@ -734,13 +2665,80 @@ card:
 		frames: borderless art, frameless art, fullart
 		other_options: auto nyx crowns, vorthos box
 		remove_from_autocount: yes
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Chikyu)
 		!design Timespiraled
 		!num 21
+	uid: 69170075789694663715558205120671
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2017-03-20 07:37:45
 	time_modified: 2022-01-31 18:03:12
 	extra_data:
@@ -765,12 +2763,80 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2017 Wizards of the Coast
 	copyright_3: 
+	vorthos_box: Chikyu
 card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: false
 	notes:
 		!hidetag (the Wasteland)
 		!design Timespiraled
 		!num 22
+	uid: 20590474271556652589080852897068
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 01:44:31
 	time_modified: 2022-01-28 18:15:46
 	extra_data:
@@ -795,41 +2861,80 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: The Wasteland
 card:
-	stylesheet: m15-textless
-	stylesheet_version: 2024-09-01
-	has_styling: false
-	notes:
-		!hidetag (Ayken Saint)
-		!design Timespiraled
-		!num 23
-	time_created: 2020-04-16 01:44:31
-	time_modified: 2022-01-31 18:03:19
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image27
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice Wayfarer’s Shrine: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor></i-flavor>
-	illustrator: David Cofre
-	custom_card_number: 023
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: Ayken
-	copyright_2: 
-	copyright_3: 
-card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: false
 	notes:
 		!hidetag (Ayken Urban)
 		!design Timespiraled
 		!num 24
+	uid: 58648579057923922530412118225988
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-04-16 01:44:31
 	time_modified: 2022-01-28 18:15:59
 	extra_data:
@@ -854,21 +2959,89 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Ayken
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5,5,
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Cloudscape)
 		!design Timespiraled
 		!num 25
+	uid: 11977310827785424234290855633755
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-11-14 17:59:55
 	time_modified: 2022-01-31 18:03:26
 	extra_data:
@@ -895,19 +3068,89 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2020 Wizards of the Coast
 	copyright_3: ™ & © 2020 Wizards of the Coast
+	vorthos_box: Cirrusea
 card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5,5,
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Elmare)
 		!design Timespiraled
 		!num 26
+	uid: 55575595056611073874546884968815
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-05-07 18:28:16
 	time_modified: 2022-01-28 18:16:39
 	extra_data:
@@ -937,14 +3180,80 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Elmare
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: false
 	notes:
 		!hidetag (Shiryen)
 		!design Timespiraled
 		!num 27
+	uid: 39981566668371567780910917539449
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-05-07 18:28:16
 	time_modified: 2022-01-28 18:16:55
 	extra_data:
@@ -969,21 +3278,89 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Shiryen
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5,5,
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Arkadai)
 		!design Timespiraled
 		!num 28
+	uid: 94423656948365186108374916557135
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-05-07 18:28:16
 	time_modified: 2022-01-28 18:17:13
 	extra_data:
@@ -1010,21 +3387,89 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Arkadai
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5,5,
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Revio)
 		!design Timespiraled
 		!num 29
+	uid: 56434379947652954303168096566827
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-05-07 18:28:16
 	time_modified: 2022-01-28 18:17:26
 	extra_data:
@@ -1051,21 +3496,89 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Revio
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5,5,
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Alkabah)
 		!design Timespiraled
 		!num 30
+	uid: 66838815409184848218005715829244
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-05-07 18:28:16
 	time_modified: 2022-01-28 18:17:38
 	extra_data:
@@ -1092,21 +3605,89 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Alkabah
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5,5,
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Aetenus)
 		!design Timespiraled
 		!num 31
+	uid: 92847983539899176594127931537090
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2021-12-05 17:39:33
 	time_modified: 2022-01-25 16:24:11
 	extra_data:
@@ -1130,12 +3711,80 @@ card:
 	copyright: 
 	copyright_2: Queen Emily#1312
 	copyright_3: Queen Emily#1312
+	vorthos_box: Aetenus
 card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: false
 	notes:
 		!hidetag (Kaag’dhri)
 		!design Timespiraled
 		!num 32
+	uid: 69186490096543181591923363947555
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-09-07 22:45:31
 	time_modified: 2022-01-25 16:21:04
 	extra_data:
@@ -1160,21 +3809,89 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Kaag'dhri
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Onora)
 		!design Timespiraled
 		!num 33
+	uid: 25455873491767663520251172714173
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2022-01-13 19:13:57
 	time_modified: 2022-01-25 16:22:59
 	extra_data:
@@ -1201,56 +3918,89 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Onora
 card:
-	stylesheet: m15-godzilla
-	stylesheet_version: 2024-06-06
-	has_styling: true
-	styling_data:
-		frame_options: no alias
-		chop_text: 3, 7,
-		remove_from_autocount: yes
-		text_box_mana_symbols: magic-mana-small.mse-symbol-font
-		center_text: never
-		overlay: 
-	notes:
-		!hidetag (Runatos)
-		!design Timespiraled
-		!num 34
-	time_created: 2020-07-01 00:00:00
-	time_modified: 2022-01-25 16:22:29
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image34
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text:
-		<i-flavor>“Beyond this marker lie foes you cannot prepare for. Fare thee well, traveler.”<soft-line>
-		—Rune carvings</soft-line></i-flavor>
-	illustrator: TylerEdlinArt
-	custom_card_number: 034
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: Runatos
-	copyright_2: 
-	copyright_3: 
-card:
+	stylesheet: m15-altered
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5
 		frames: 
 		other_options: auto nyx crowns, vorthos box
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Virtualia)
 		!design Timespiraled
 		!num 35
+	uid: 22204230376999988463431764082706
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2020-07-01 00:00:00
 	time_modified: 2022-06-22 10:13:15
 	extra_data:
@@ -1274,73 +4024,10 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
-card:
-	stylesheet: m15-scroll-demon
-	stylesheet_version: 2024-09-01
-	has_styling: false
-	notes:
-		!hidetag (Ophorio)
-		!design Timespiraled
-		!num 36
-
-	time_created: 2017-03-20 07:37:45
-	time_modified: 2022-06-22 10:31:56
-	extra_data:
-		magic-m15-altered: vorthos_box: Ophorio
-	card_color: land
-	name: Wayfarer’s Shrine
-	image: image36
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor>Where once divided was now aligned, fate and freedom now intertwined.</i-flavor>
-	illustrator: Jeffrey Smith
-	custom_card_number: 036
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: Ophorio
-	copyright_2: ™ & © 2017 Wizards of the Coast
-	copyright_3: 
-card:
-	stylesheet: old
-	stylesheet_version: 2024-05-29
-	has_styling: false
-	notes:
-		!hidetag (Novea)
-		!design Timespiraled
-		!num 37
-
-	time_created: 2017-03-20 07:37:45
-	time_modified: 2022-06-22 10:35:04
-	extra_data:
-		magic-m15-altered: vorthos_box: Novea
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image37
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor>The shelter’s builder is unknown, but thanked all the same.</i-flavor>
-	illustrator: Thomas van den Heuvel
-	custom_card_number: 021
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: Timespiraled  Novea 37
-	copyright_2: ™ & © 2017 Wizards of the Coast
-	copyright_3: 
+	vorthos_box: Virtualia
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5
@@ -1348,14 +4035,80 @@ card:
 		frames: 
 		other_options: auto nyx crowns, vorthos box
 		remove_from_autocount: yes
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Daisite Camp)
 		!design Timespiraled
 		!num 38
-
+	uid: 24037004094194684126313248913508
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2017-03-20 07:37:45
 	time_modified: 2022-06-22 10:40:51
 	extra_data:
@@ -1380,9 +4133,10 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2017 Wizards of the Coast
 	copyright_3: 
+	vorthos_box: Daisite
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5
@@ -1390,7 +4144,9 @@ card:
 		frames: 
 		other_options: auto nyx crowns, vorthos box
 		remove_from_autocount: yes
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
@@ -1399,6 +4155,71 @@ card:
 		!num 39
 		
 		!curtains
+	uid: 76445313451942765375240834749461
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2017-03-20 07:37:45
 	time_modified: 2022-06-22 10:54:42
 	extra_data:
@@ -1423,66 +4244,92 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2017 Wizards of the Coast
 	copyright_3: 
-card:
-	stylesheet: m15-black
-	stylesheet_version: 2024-05-27
-	has_styling: true
-	styling_data:
-		chop_top: 8,5,
-		popout_image_style: 0,0,375,523,
-		card_watermark: watermarks/KXP/usona_light.png
-		text_box_mana_symbols: magic-mana-small.mse-symbol-font
-		overlay: 
-	notes:
-		!hidetag (Usona)
-		!design Timespiraled
-		!num 40
-
-	time_created: 2017-03-20 07:37:45
-	time_modified: 2022-06-22 10:27:50
-	extra_data:
-		magic-m15-altered: vorthos_box: Ophorio
-		magic-m15-black:
-			vorthos_box: Usona
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image40
-	image_2: 
-	mainframe_image: mainframe_image1
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor><error-spelling:en_US>Usona’s</error-spelling:en_US> denizens grew more passive by the day, while the building storm grew ever more furious in turn.</i-flavor>
-	watermark: custom watermark card
-	illustrator: George Johnstone
-	custom_card_number: 040
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: 
-	copyright_2: ™ & © 2017 Wizards of the Coast
-	copyright_3: 
+	vorthos_box: Laptew
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5
 		chop_bottom: 5
 		frames: 
 		other_options: auto nyx crowns, vorthos box
-		card_watermark: watermarks/KXP/arc.png
 		remove_from_autocount: yes
+		card_watermark: watermarks/KXP/arc.png
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Volaria)
 		!design Timespiraled
 		!num 41
-
+	uid: 63963255679159242316822060883217
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2017-03-20 07:37:45
 	time_modified: 2022-06-22 10:36:35
 	extra_data:
@@ -1508,15 +4355,18 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2017 Wizards of the Coast
 	copyright_3: 
+	vorthos_box: Volaria
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5,2,
 		other_options: auto nyx crowns, vorthos box
 		card_watermark: watermarks/KXP/aus.png
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
@@ -1525,6 +4375,71 @@ card:
 		!num 42
 		
 		frogs Arturo Gutierrez
+	uid: 85214630040049949536536363247005
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2017-03-20 07:37:45
 	time_modified: 2022-06-22 11:08:58
 	extra_data:
@@ -1550,60 +4465,80 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2017 Wizards of the Coast
 	copyright_3: 
+	vorthos_box: Duwinda
 card:
-	stylesheet: m15-future
-	stylesheet_version: 2024-06-06
+	stylesheet: m15-treasure-maps
+	stylesheet_version: 2026-09-06
 	has_styling: false
-	notes:
-		!hidetag (Skalor)
-		!design Timespiraled
-		!num 43
-
-	time_created: 2017-03-20 07:37:45
-	time_modified: 2022-06-22 10:58:05
-	extra_data:
-		magic-m15-altered: vorthos_box: Ophorio
-		magic-m15-future:
-			vorthos_box: Skalor
-	card_color: land, multicolor
-	name: Wayfarer’s Shrine
-	image: image43
-	image_2: 
-	mainframe_image: 
-	mainframe_image_2: 
-	super_type: <word-list-type-en>Land</word-list-type-en>
-	sub_type: <word-list-land></word-list-land>
-	rarity: special
-	rule_text: <sym-auto>T</sym-auto>, Pay 1 life, Sacrifice <atom-cardname><nospellcheck>Wayfarer’s Shrine</nospellcheck></atom-cardname>: Search your library for a basic land card, put it onto the battlefield, then shuffle.
-	flavor_text: <i-flavor>“Run faster. Jump higher. Pay up.”</i-flavor>
-	watermark: custom watermark one
-	illustrator: Yujin Choo
-	custom_card_number: 043
-	card_code_text: Timespiraled
-	card_code_text_2: Timespiraled
-	card_code_text_3: Timespiraled
-	copyright: 
-	copyright_2: ™ & © 2017 Wizards of the Coast
-	copyright_3: 
-card:
-	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
-	has_styling: true
-	styling_data:
-		chop_top: 
-		chop_bottom: 
-		frames: map
-		other_options: auto nyx crowns, vorthos box
-		card_watermark: watermarks/KXP/tirvana.png
-		remove_from_autocount: yes
-		text_box_mana_symbols: magic-mana-small.mse-symbol-font
-		level_mana_symbols: magic-mana-large.mse-symbol-font
-		overlay: 
 	notes:
 		!hidetag (Tirvana)
 		!design Timespiraled
 		!num 44
-
+	uid: 55427400627751337465436640642599
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2017-03-20 07:37:45
 	time_modified: 2022-06-22 10:50:52
 	extra_data:
@@ -1629,9 +4564,10 @@ card:
 	copyright: 
 	copyright_2: ™ & © 2017 Wizards of the Coast
 	copyright_3: 
+	vorthos_box: Tirvana
 card:
 	stylesheet: m15-altered
-	stylesheet_version: 2024-09-23
+	stylesheet_version: 2026-12-13
 	has_styling: true
 	styling_data:
 		chop_top: 5
@@ -1639,14 +4575,80 @@ card:
 		frames: 
 		other_options: vorthos box
 		remove_from_autocount: yes
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
+		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
 	notes:
 		!hidetag (Feanav)
 		!design Timespiraled
 		!num 45
-
+	uid: 00910579305453419168693521381166
+	linked_card_1: 
+	linked_card_2: 
+	linked_card_3: 
+	linked_card_4: 
+	linked_card_5: 
+	linked_card_6: 
+	linked_card_7: 
+	linked_card_8: 
+	linked_card_9: 
+	linked_card_10: 
+	linked_card_11: 
+	linked_card_12: 
+	linked_card_13: 
+	linked_card_14: 
+	linked_card_15: 
+	linked_card_16: 
+	linked_card_17: 
+	linked_card_18: 
+	linked_card_19: 
+	linked_card_20: 
+	linked_card_21: 
+	linked_card_22: 
+	linked_card_23: 
+	linked_card_24: 
+	linked_card_25: 
+	linked_card_26: 
+	linked_card_27: 
+	linked_card_28: 
+	linked_card_29: 
+	linked_card_30: 
+	linked_card_31: 
+	linked_card_32: 
+	linked_relation_1: 
+	linked_relation_2: 
+	linked_relation_3: 
+	linked_relation_4: 
+	linked_relation_5: 
+	linked_relation_6: 
+	linked_relation_7: 
+	linked_relation_8: 
+	linked_relation_9: 
+	linked_relation_10: 
+	linked_relation_11: 
+	linked_relation_12: 
+	linked_relation_13: 
+	linked_relation_14: 
+	linked_relation_15: 
+	linked_relation_16: 
+	linked_relation_17: 
+	linked_relation_18: 
+	linked_relation_19: 
+	linked_relation_20: 
+	linked_relation_21: 
+	linked_relation_22: 
+	linked_relation_23: 
+	linked_relation_24: 
+	linked_relation_25: 
+	linked_relation_26: 
+	linked_relation_27: 
+	linked_relation_28: 
+	linked_relation_29: 
+	linked_relation_30: 
+	linked_relation_31: 
+	linked_relation_32: 
 	time_created: 2022-06-22 10:03:04
 	time_modified: 2022-06-30 08:53:11
 	extra_data:
@@ -1670,6 +4672,7 @@ card:
 	copyright: 
 	copyright_2: 
 	copyright_3: 
+	vorthos_box: Feanav
 version_control:
 	type: none
 apprentice_code: 
