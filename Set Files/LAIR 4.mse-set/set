@@ -3725,7 +3725,7 @@ card:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
 	notes:
 		!hidetag (SL154)
-		!update
+		
 		!append  (Once each turn, you may exile a card with prophecy as you reveal it. When you do, you may cast it for its prophecy cost as long as it’s exiled.)
 	uid: 66882772141778814107105131736187
 	linked_card_1: 

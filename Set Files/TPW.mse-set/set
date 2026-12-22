@@ -5909,7 +5909,7 @@ card:
 		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
-	notes: !update nerfed: Token adder now has a type restriction.
+	notes: 
 	uid: 38103777534977433061763571151074
 	linked_card_1: 
 	linked_card_2: 

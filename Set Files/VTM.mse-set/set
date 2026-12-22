@@ -8095,7 +8095,7 @@ card:
 		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		overlay: 
-	notes: !update nerfed: Was 2/2 for {1}{B}.
+	notes: 
 	uid: 93518561850239885260744982070012
 	linked_card_1: 
 	linked_card_2: 

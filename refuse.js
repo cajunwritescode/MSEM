@@ -23,9 +23,9 @@ function refuse(fn) {
 		}
 		if(downdate) {
 			let update_match = lines[l].match(/!update/)
-			let patch_match = lines[l].match(/!update [^ :]: [^\n]+/);
+			let patch_match = lines[l].match(/!update [^ :]+: [^\n]+/);
 			if(patch_match) {
-				lines[l] = lines[l].replace(/!update [^ :]: [^\n]+/, "");
+				lines[l] = lines[l].replace(/!update [^ :]+: [^\n]+/, "");
 			}else if(update_match) {
 				lines[l] = lines[l].replace(/!update/, "");
 			}

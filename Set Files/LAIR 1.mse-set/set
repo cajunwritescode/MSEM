@@ -1,6 +1,6 @@
 ﻿mse_version: 2.6.0
 game: magic
-game_version: 2026-09-24
+game_version: 2026-11-09
 stylesheet: m15-altered
 stylesheet_version: 2026-09-13
 set_info:
@@ -158,7 +158,7 @@ card:
 		overlay: 
 	notes:
 		!hidetag (SL01)
-		!update
+		
 		Keep smiling through... just like you always do...
 	uid: 16983837041037477254287011166554
 	linked_card_1: 
@@ -253,7 +253,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL01)
-		!update
+
 	uid: 05537436946474579131122682851334
 	linked_card_1: 
 	linked_card_2: 
@@ -346,7 +346,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL01)
-		!update
+
 	uid: 44258318268875409189466919954002
 	linked_card_1: 
 	linked_card_2: 
@@ -438,7 +438,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL01)
-		!update
+
 	uid: 86420793062373951824001252468614
 	linked_card_1: 
 	linked_card_2: 
@@ -532,7 +532,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL01)
-		!update
+
 	uid: 01127729493783513995676332407663
 	linked_card_1: 
 	linked_card_2: 
@@ -625,7 +625,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL02)
-		!update
+		
 		“Please, Emperor Tzhai, stay my execution just one more night. I have a story for you.”
 	uid: 94641924214437165846088233426166
 	linked_card_1: 
@@ -719,7 +719,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL02)
-		!update
+
 	uid: 58684832244100582887698045500411
 	linked_card_1: 
 	linked_card_2: 
@@ -812,7 +812,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL02)
-		!update
+
 	uid: 54544678647925265237533946123933
 	linked_card_1: 
 	linked_card_2: 
@@ -907,7 +907,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL02)
-		!update
+
 	uid: 89169304888257634278332257173292
 	linked_card_1: 
 	linked_card_2: 
@@ -1000,7 +1000,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL02)
-		!update
+
 	uid: 63849162617291430225380667063080
 	linked_card_1: 
 	linked_card_2: 
@@ -5623,7 +5623,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL10)
-		!update
+		
 		The seer sat before me, wrapped gently in smoke and satin.
 		A small smile in purple-painted lips peeked out from under her silk veil.
 		Her crystal on the table before her swam in an inner light that set my heart pattering.
@@ -5723,7 +5723,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL10)
-		!update
+
 	uid: 10554448224013125003194750773322
 	linked_card_1: 
 	linked_card_2: 
@@ -5821,7 +5821,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL10)
-		!update
+
 	uid: 55738258232949044563062833845933
 	linked_card_1: 
 	linked_card_2: 
@@ -5912,7 +5912,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL10)
-		!update
+
 	uid: 80097113752493811007029671536760
 	linked_card_1: 
 	linked_card_2: 
@@ -6007,7 +6007,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL10)
-		!update
+
 	uid: 49450943832947096621965829656285
 	linked_card_1: 
 	linked_card_2: 
@@ -37309,6 +37309,7 @@ card:
 	notes:
 		!hidetag (SL50)
 		!append  (As you cast an instant or sorcery spell, you may exile one card with reprise from your graveyard and pay its reprise cost. If you do, add its effects to that spell.)
+		!update
 	uid: 71742149565030504039303752753109
 	linked_card_1: 
 	linked_card_2: 
@@ -37375,7 +37376,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2021-10-01 22:30:11
-	time_modified: 2024-08-24 06:53:29
+	time_modified: 2026-12-04 15:24:47
 	name: Meteor Volley
 	casting_cost: 1RR
 	image: image501
@@ -37391,7 +37392,7 @@ card:
 	flavor_text:
 		<i-flavor>“I really love Spell Cards like this. Super high-temperature and SUPER hot.”<soft-line>
 		—</i>The <error-spelling:en_US>Grimoire</error-spelling:en_US> of Marisa<i></soft-line></i-flavor>
-	illustrator: Reiuji Utsuho
+	illustrator: sunyup
 	custom_card_number: 393
 	card_code_text: Korakhos
 	card_code_text_2: Korakhos
@@ -39898,7 +39899,7 @@ card:
 		[-7]: <margin:130:0:0>You get an emblem with “At the beginning of each end step, you may draw X cards, where X is the amount of life your opponents lost this turn.”</margin:130:0:0>
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -39994,7 +39995,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 66617685902206115053164731719659
@@ -40185,7 +40186,7 @@ card:
 	copyright_3: © Wizards of the Coast and Matt
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 77655470048121212797496938111749
@@ -41561,7 +41562,7 @@ card:
 		[-X]: <margin:130:0:5>Exile the top X cards of your library. Until the end of your next turn, you may play two cards exiled with Trainee Karina <error-spelling:en_US:/magic.mse-game/dictionary/magic-words>Oblay</error-spelling:en_US:/magic.mse-game/dictionary/magic-words>.</margin:130:0:5>
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -41656,7 +41657,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -41749,7 +41750,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -41844,7 +41845,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -41939,7 +41940,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -42034,7 +42035,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
@@ -42327,7 +42328,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: !exportname Dragon (SL14)
 	uid: 88785284735039691424264185776381
@@ -42419,7 +42420,7 @@ card:
 	copyright_3: ™ & © 2020 CanterburyEgg
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 44645291965458963792205430855491
@@ -42511,7 +42512,7 @@ card:
 	copyright_3: ™ & © 2020 CanterburyEgg
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 13460909606275839742599425957828
@@ -42603,7 +42604,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: !exportname Elemental (SL19)
 	uid: 73166874159807502569507558325254
@@ -42695,7 +42696,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes:
 		!exportname Roggar’s Elemental (SL19)
@@ -42789,7 +42790,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: 
@@ -42885,7 +42886,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 31895556814117583073402651808378
@@ -42974,7 +42975,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: 
@@ -43069,7 +43070,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 20072214764412525049108551670762
@@ -43160,7 +43161,7 @@ card:
 	copyright_3: Aquaphobia — ThomasG
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 66749954169777838498835886509347
@@ -43249,7 +43250,7 @@ card:
 	copyright_3: Artist Series: Qinni — Cajun
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: !exportname Treasure (SL25)
 	uid: 36402950373556084720526299769995
@@ -43338,7 +43339,7 @@ card:
 	copyright_3: Artist Series: Qinni — Cajun
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		popout_image_style: 0,0,375,523,
@@ -43437,7 +43438,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: !exportname Xenocrata Warrior
 	uid: 78052677973100305584752514176167
@@ -43530,7 +43531,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-21
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: two
@@ -43829,7 +43830,7 @@ card:
 	vorthos_box: He/Him
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 15762667443153668513335504598654
@@ -43921,7 +43922,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -44017,7 +44018,7 @@ card:
 	secondary_copyright: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: copy, tall
@@ -45850,7 +45851,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -45945,7 +45946,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -46042,7 +46043,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -46137,7 +46138,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -46563,7 +46564,7 @@ card:
 		[-X]: <margin:130:0:0><atom-legname><nospellcheck>Ameret</nospellcheck></atom-legname> deals X damage to any target. You gain X life.</margin:130:0:0>
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -46659,7 +46660,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: false
 	notes: 
 	uid: 51110954630887913808795880128592
@@ -46749,7 +46750,7 @@ card:
 	copyright_3: 
 card:
 	stylesheet: m15-mainframe-tokens
-	stylesheet_version: 2026-09-19
+	stylesheet_version: 2026-10-05
 	has_styling: true
 	styling_data:
 		frames: M20
@@ -47706,7 +47707,7 @@ card:
 	special_text_2: 
 card:
 	stylesheet: m15-saga
-	stylesheet_version: 2026-09-21
+	stylesheet_version: 2026-10-06
 	has_styling: true
 	styling_data:
 		chapter_textboxes: three

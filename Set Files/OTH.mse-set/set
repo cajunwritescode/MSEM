@@ -28800,7 +28800,7 @@ card:
 		overlay: 
 	notes:
 		Temur
-		!update
+		
 	uid: 03546197663821886512743218494399
 	linked_card_1: 08128706828416191048307274420223
 	linked_card_2: 
@@ -28925,7 +28925,7 @@ card:
 		overlay: 
 	notes:
 		Temur
-		!update
+		
 	uid: 08128706828416191048307274420223
 	linked_card_1: 03546197663821886512743218494399
 	linked_card_2: 
@@ -30258,7 +30258,7 @@ card:
 		promo: no
 		inverted_common_symbol: no
 		overlay: 
-	notes: !update
+	notes: 
 	uid: 65402898211161322940104234838419
 	linked_card_1: 32446873923509272710703989829300
 	linked_card_2: 
@@ -30384,7 +30384,7 @@ card:
 		overlay: 
 	notes:
 		
-		!update
+		
 	uid: 32446873923509272710703989829300
 	linked_card_1: 65402898211161322940104234838419
 	linked_card_2: 

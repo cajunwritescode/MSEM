@@ -1349,7 +1349,7 @@ card:
 
 card:
 	has_styling: false
-	notes: !update
+	notes: 
 	time_created: 2015-09-13 23:14:11
 	time_modified: 2026-07-30 20:29:59
 	name: Sharp Eyed Sentinel

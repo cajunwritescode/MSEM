@@ -3951,7 +3951,7 @@ card:
 	card_code_text_3: 
 card:
 	has_styling: false
-	notes: !update
+	notes: 
 	uid: 09296534613277387442576928423576
 	linked_card_1: 
 	linked_card_2: 
@@ -44172,7 +44172,7 @@ card:
 		overlay: 
 	notes:
 		Slot 17	‎ 	Black	‎ 	Rare or Mythic	‎ 	Noncreature (MV 1-3)																						
-		!update buffed: Can now choose not to discard.
+		
 	uid: 06011255396679612536803742264055
 	linked_card_1: 
 	linked_card_2: 

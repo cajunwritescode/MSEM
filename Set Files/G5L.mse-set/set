@@ -8172,7 +8172,7 @@ card:
 		!tag GolnaRule
 		3color
 		!tag Shomi
-		!update nerfed: Was Draw X cards, then discard two.
+		!update
 	uid: 10918977531317971923783472526580
 	linked_card_1: 
 	linked_card_2: 
@@ -8239,7 +8239,7 @@ card:
 	linked_relation_31: 
 	linked_relation_32: 
 	time_created: 2025-11-03 12:03:50
-	time_modified: 2026-11-29 14:27:49
+	time_modified: 2026-12-04 15:23:16
 	name: Call to Wander
 	casting_cost: 1GUR
 	image: image188.png
@@ -8253,7 +8253,7 @@ card:
 	sub_type_2: 
 	sub_type_3: 
 	rarity: uncommon
-	rule_text: Look at the top X cards of your library, where X is the number of differently named land you control. Put up to three into your hand and the rest on the bottom in a random order.
+	rule_text: Look at the top X cards of your library, where X is the number of differently named lands you control. Put up to three cards from among them into your hand and the rest on the bottom in a random order.
 	flavor_text:
 		<i-flavor>“You look like someone who enjoys regretting things later. I like that.”<soft-line>
 		—<error-spelling:en_US>Shomi</error-spelling:en_US>, Wanderer of Tales</soft-line></i-flavor>
@@ -10082,7 +10082,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
-		!update
+
 	uid: 27648597005101698095943875367207
 	linked_card_1: 
 	linked_card_2: 
@@ -10179,7 +10179,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
-		!update
+
 	uid: 50387987227798255624890056524026
 	linked_card_1: 
 	linked_card_2: 
@@ -10374,7 +10374,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
-		!update
+
 	uid: 95078080566626306281607542500172
 	linked_card_1: 
 	linked_card_2: 
@@ -10662,7 +10662,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
-		!update
+
 	uid: 34261989849374682033899085845670
 	linked_card_1: 
 	linked_card_2: 
@@ -10759,7 +10759,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
-		!update
+
 	uid: 66604884064350031523054204184237
 	linked_card_1: 
 	linked_card_2: 
@@ -21124,7 +21124,7 @@ card:
 	notes:
 		!tag Alkabah
 		!tag GolnaRule
-		!update nerfed: Previously gained life if you controlled two other Satrapies.
+
 	uid: 45078732693830639657602030507044
 	linked_card_1: 
 	linked_card_2: 

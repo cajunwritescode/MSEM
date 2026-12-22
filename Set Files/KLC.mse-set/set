@@ -8848,7 +8848,7 @@ card:
 		overlay: 
 	notes:
 		creature, CMC1, defender, ascension
-		!update
+		
 	uid: 90084988237927309931773753315493
 	linked_card_1: 55179832596510250327678588160934
 	linked_card_2: 
@@ -8973,7 +8973,7 @@ card:
 		overlay: 
 	notes:
 		creature, CMC1, defender, ascension
-		!update
+		
 	uid: 55179832596510250327678588160934
 	linked_card_1: 90084988237927309931773753315493
 	linked_card_2: 
@@ -9104,7 +9104,7 @@ card:
 		SAKON: Missing "you may" from the tap/untap ability
 		FLUFFY: added
 		!export 
-		!update
+		
 	uid: 45586609736788044673796868263571
 	linked_card_1: 31777106974455122088420583834647
 	linked_card_2: 
@@ -9234,7 +9234,7 @@ card:
 		SAKON: Missing "you may" from the tap/untap ability
 		FLUFFY: added
 		!export 
-		!update
+		
 	uid: 31777106974455122088420583834647
 	linked_card_1: 45586609736788044673796868263571
 	linked_card_2: 
@@ -9361,7 +9361,7 @@ card:
 		Creature, Ascension
 		changed
 		changed2
-		!update
+		
 	uid: 63413286051912847860729774990591
 	linked_card_1: 67545983257226383737821232704158
 	linked_card_2: 
@@ -9488,7 +9488,7 @@ card:
 		Creature, Ascension
 		changed
 		changed2
-		!update
+		
 	uid: 67545983257226383737821232704158
 	linked_card_1: 63413286051912847860729774990591
 	linked_card_2: 
@@ -9614,7 +9614,7 @@ card:
 		overlay: 
 	notes:
 		Creature, any effect, Ascension
-		!update
+		
 	uid: 22393044116632997475522167077918
 	linked_card_1: 48319705627361335274652528966269
 	linked_card_2: 
@@ -9737,7 +9737,7 @@ card:
 		overlay: 
 	notes:
 		Creature, any effect, Ascension
-		!update
+		
 	uid: 48319705627361335274652528966269
 	linked_card_1: 22393044116632997475522167077918
 	linked_card_2: 
@@ -9866,7 +9866,7 @@ card:
 	notes:
 		Creature, cmc 2, aggressive stats, Ascension
 		changed 
-		!update
+		
 	uid: 93105838741723499396658912176824
 	linked_card_1: 78235802386269517209555113230314
 	linked_card_2: 
@@ -9992,7 +9992,7 @@ card:
 	notes:
 		Creature, cmc 2, aggressive stats, Ascension
 		changed 
-		!update
+		
 	uid: 78235802386269517209555113230314
 	linked_card_1: 93105838741723499396658912176824
 	linked_card_2: 
@@ -10118,7 +10118,7 @@ card:
 	notes:
 		Creature, any effect, Ascension
 		changed
-		!update
+		
 	uid: 02158306110463825450192715196297
 	linked_card_1: 32198675854980779930860913806677
 	linked_card_2: 
@@ -10245,7 +10245,7 @@ card:
 	notes:
 		Creature, any effect, Ascension
 		changed
-		!update
+		
 	uid: 32198675854980779930860913806677
 	linked_card_1: 02158306110463825450192715196297
 	linked_card_2: 
@@ -10374,7 +10374,7 @@ card:
 	notes:
 		Creature, cmc 2, ramp, Ascension
 		changed
-		!update
+		
 	uid: 27092729605208981881814347563540
 	linked_card_1: 63382095097945713058479785940141
 	linked_card_2: 
@@ -10501,7 +10501,7 @@ card:
 	notes:
 		Creature, cmc 2, ramp, Ascension
 		changed
-		!update
+		
 	uid: 63382095097945713058479785940141
 	linked_card_1: 27092729605208981881814347563540
 	linked_card_2: 
@@ -10626,7 +10626,7 @@ card:
 		overlay: 
 	notes:
 		Creature, any effect, Ascension
-		!update
+		
 	uid: 95299690016618252312624974601493
 	linked_card_1: 55192979154516546991635458436182
 	linked_card_2: 
@@ -10751,7 +10751,7 @@ card:
 		overlay: 
 	notes:
 		Creature, any effect, Ascension
-		!update
+		
 	uid: 55192979154516546991635458436182
 	linked_card_1: 95299690016618252312624974601493
 	linked_card_2: 

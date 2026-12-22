@@ -1,6 +1,6 @@
 ﻿mse_version: 2.6.0
 game: magic
-game_version: 2026-09-24
+game_version: 2026-11-09
 stylesheet: m15-altered
 stylesheet_version: 2026-09-13
 set_info:
@@ -520,7 +520,7 @@ card:
 card:
 	has_styling: true
 	styling_data:
-		chop_top: -5,5,
+		chop_top: ,5,
 		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
 		text_box_mana_symbols: magic-mana-small.mse-symbol-font
 		casting_cost_mana_symbols: magic-mana-large.mse-symbol-font
@@ -3660,7 +3660,7 @@ card:
 	copyright_3: 
 card:
 	has_styling: false
-	notes: !update nerfed: Previously milled until you hit a land.
+	notes: 
 	uid: 61591663829015393895045464595936
 	linked_card_1: 
 	linked_card_2: 

@@ -26808,7 +26808,7 @@ card:
 	has_styling: false
 	notes:
 		!hidetag (SL85)
-		!update
+		
 		!append  (Create a Clue token. It’s an artifact with “[2], Sacrifice this token: Draw a card.”)
 	uid: 86933633852030446858893709161927
 	linked_card_1: 
@@ -31620,7 +31620,7 @@ card:
 	notes:
 		!design thecatseighthlife
 		!hidetag (SL91)
-		!update
+		
 	uid: 66309719019899498952486305494066
 	linked_card_1: 
 	linked_card_2: 
@@ -32424,7 +32424,7 @@ card:
 		overlay: 
 	notes:
 		!hidetag (SL93)
-		!update
+		
 	uid: 22016427882400901548603266765621
 	linked_card_1: 
 	linked_card_2: 
@@ -35711,7 +35711,7 @@ card:
 		overlay: 
 	notes:
 		!hidetag (SL98)
-		!update
+		
 	uid: 88486988547161163574192297176853
 	linked_card_1: 
 	linked_card_2: 

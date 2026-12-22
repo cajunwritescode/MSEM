@@ -13908,7 +13908,7 @@ card:
 		overlay: 
 	notes:
 		!tag Evelynn
-		!update
+		
 	uid: 10871483145245673704913628514752
 	linked_card_1: 
 	linked_card_2: 
@@ -14111,7 +14111,7 @@ card:
 		level_mana_symbols: magic-mana-large.mse-symbol-font
 		inverted_common_symbol: yes
 		overlay: 
-	notes: !update
+	notes: 
 	uid: 68818366051268722716514203160047
 	linked_card_1: 
 	linked_card_2: 

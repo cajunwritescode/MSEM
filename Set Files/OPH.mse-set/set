@@ -5236,7 +5236,7 @@ card:
 card:
 	has_styling: false
 	notes:
-		!update nerfed: now exiles instead of shuffling
+		
 		Was 5UUU, Proph 3UUU, added cast from exile bonus
 	uid: 88446544460539406270745537490540
 	linked_card_1: 
@@ -13205,7 +13205,7 @@ card:
 	copyright_3: ™ & © 2016 Wizards of the Coast
 card:
 	has_styling: false
-	notes: !update buffed: Was frenzy 1.
+	notes: 
 	uid: 15742070130191027326789512426385
 	linked_card_1: 
 	linked_card_2: 
